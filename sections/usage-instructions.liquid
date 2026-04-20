@@ -1,0 +1,630 @@
+{{ 'section-usage-instructions.css' | asset_url | stylesheet_tag }}
+
+{%- style -%}
+  #shopify-section-{{ section.id }} {
+    --usage-bg: {{ section.settings.background_color }};
+    --usage-text: {{ section.settings.text_color }};
+    --usage-divider: {{ section.settings.divider_color }};
+    --usage-bullet: {{ section.settings.bullet_color }};
+    --usage-padding-top: {{ section.settings.padding_top }}px;
+    --usage-padding-bottom: {{ section.settings.padding_bottom }}px;
+    --usage-max-width: {{ section.settings.max_width }}px;
+  }
+{%- endstyle -%}
+
+<section class="usage-instructions" id="usage-instructions-{{ section.id }}">
+  <div class="usage-instructions__container">
+
+    {% if section.settings.section_title != blank %}
+      <h2 class="usage-instructions__title">{{ section.settings.section_title }}</h2>
+    {% endif %}
+
+    <div class="usage-instructions__list">
+      {%- for block in section.blocks -%}
+        <div class="usage-instructions__item" {{ block.shopify_attributes }}>
+
+          {%- case block.type -%}
+
+            {%- when 'text_item' -%}
+              <div class="usage-instructions__text-block">
+                <span class="usage-instructions__number">{{ block.settings.number }}</span>
+                <div class="usage-instructions__content">
+                  <p class="usage-instructions__paragraph">{{ block.settings.text }}</p>
+                </div>
+              </div>
+
+            {%- when 'text_with_bullets' -%}
+              <div class="usage-instructions__text-block">
+                <span class="usage-instructions__number">{{ block.settings.number }}</span>
+                <div class="usage-instructions__content">
+                  <p class="usage-instructions__paragraph">{{ block.settings.heading_text }}</p>
+                  <ul class="usage-instructions__bullet-list">
+                    {% if block.settings.bullet_1 != blank %}
+                      <li>{{ block.settings.bullet_1 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_2 != blank %}
+                      <li>{{ block.settings.bullet_2 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_3 != blank %}
+                      <li>{{ block.settings.bullet_3 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_4 != blank %}
+                      <li>{{ block.settings.bullet_4 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_5 != blank %}
+                      <li>{{ block.settings.bullet_5 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_6 != blank %}
+                      <li>{{ block.settings.bullet_6 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_7 != blank %}
+                      <li>{{ block.settings.bullet_7 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_8 != blank %}
+                      <li>{{ block.settings.bullet_8 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_9 != blank %}
+                      <li>{{ block.settings.bullet_9 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_10 != blank %}
+                      <li>{{ block.settings.bullet_10 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_11 != blank %}
+                      <li>{{ block.settings.bullet_11 }}</li>
+                    {% endif %}
+                    {% if block.settings.bullet_12 != blank %}
+                      <li>{{ block.settings.bullet_12 }}</li>
+                    {% endif %}
+                  </ul>
+                </div>
+              </div>
+
+          {%- endcase -%}
+
+        </div>
+      {%- endfor -%}
+    </div>
+
+  </div>
+</section>
+
+<style>
+  /* ============================
+     USAGE INSTRUCTIONS SECTION
+     ============================ */
+
+  .usage-instructions {
+    background-color: var(--usage-bg, #f5f0e6);
+    padding-top: var(--usage-padding-top, 60px);
+    padding-bottom: var(--usage-padding-bottom, 60px);
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    color: var(--usage-text, #4a4235);
+  }
+
+  .usage-instructions__container {
+    max-width: var(--usage-max-width, 1500px);
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  /* Section Title */
+  .usage-instructions__title {
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--usage-text, #4a4235);
+    margin: 0 0 40px 0;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--usage-divider, #d9d0c1);
+    letter-spacing: 0.02em;
+  }
+
+  /* Item List */
+  .usage-instructions__list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  /* Each Item */
+  .usage-instructions__item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--usage-divider, #d9d0c1);
+  }
+
+  .usage-instructions__item:last-child {
+    border-bottom: none;
+  }
+
+  /* Text Block Layout */
+  .usage-instructions__text-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  /* Number */
+  .usage-instructions__number {
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    font-size: 24px;
+    line-height: 1.7;
+    color: var(--usage-text, #4a4235);
+    flex-shrink: 0;
+    min-width: auto;
+    font-weight: 400;
+  }
+
+  /* Content Area */
+  .usage-instructions__content {
+    flex: 1;
+  }
+
+  /* Paragraph */
+  .usage-instructions__paragraph {
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    font-size: 24px;
+    line-height: 1.7;
+    color: var(--usage-text, #4a4235);
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  /* Bullet List */
+  .usage-instructions__bullet-list {
+    list-style: none;
+    margin: 10px 0 0 0;
+    padding: 0 0 0 16px;
+  }
+
+  .usage-instructions__bullet-list li {
+    font-family: 'Georgia', 'Times New Roman', Times, serif;
+    font-size: 20px;
+    line-height: 1.65;
+    color: var(--usage-text, #4a4235);
+    padding: 2px 0;
+    position: relative;
+    padding-left: 18px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+  }
+
+  .usage-instructions__bullet-list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--usage-bullet, #4a4235);
+    font-size: 20px;
+    line-height: 1.65;
+  }
+
+  /* ============================
+     RESPONSIVE - TABLET
+     ============================ */
+  @media screen and (max-width: 768px) {
+    .usage-instructions__container {
+      padding: 0 28px;
+    }
+
+    .usage-instructions__title {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .usage-instructions__item {
+      padding: 16px 0;
+    }
+
+    .usage-instructions__paragraph,
+    .usage-instructions__number {
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    .usage-instructions__bullet-list li {
+      font-size: 12.5px;
+    }
+    .usage-instructions__bullet-list li::before {
+     top: -7px;
+    }
+  }
+
+  /* ============================
+     RESPONSIVE - MOBILE
+     ============================ */
+  @media screen and (max-width: 480px) {
+    .usage-instructions {
+      padding-top: calc(var(--usage-padding-top, 60px) * 0.6);
+      padding-bottom: calc(var(--usage-padding-bottom, 60px) * 0.6);
+    }
+
+    .usage-instructions__container {
+      padding: 0 20px;
+    }
+
+    .usage-instructions__title {
+      font-size: 18px;
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+    }
+
+    .usage-instructions__item {
+      padding: 14px 0;
+    }
+
+    .usage-instructions__text-block {
+      gap: 3px;
+    }
+
+    .usage-instructions__paragraph,
+    .usage-instructions__number {
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .usage-instructions__bullet-list {
+      margin-top: 8px;
+      padding-left: 10px;
+    }
+
+    .usage-instructions__bullet-list li {
+      font-size: 12px;
+      padding-left: 14px;
+      line-height: 1.6;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Usage Instructions",
+  "tag": "section",
+  "class": "section-usage-instructions",
+  "settings": [
+    {
+      "type": "text",
+      "id": "section_title",
+      "label": "Section Title"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "Background Color",
+      "default": "#f5f0e6"
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "Text Color",
+      "default": "#4a4235"
+    },
+    {
+      "type": "color",
+      "id": "divider_color",
+      "label": "Divider Color",
+      "default": "#d9d0c1"
+    },
+    {
+      "type": "color",
+      "id": "bullet_color",
+      "label": "Bullet Color",
+      "default": "#4a4235"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top Padding",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom Padding",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "default": 60,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "max_width",
+      "label": "Max Content Width",
+      "min": 600,
+      "max": 1500,
+      "step": 20,
+      "default": 800,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "text_item",
+      "name": "Text Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number Prefix",
+          "default": "1."
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text Content",
+          "default": "Enter your instruction text here."
+        }
+      ]
+    },
+    {
+      "type": "text_with_bullets",
+      "name": "Text With Bullets",
+      "settings": [
+        {
+          "type": "text",
+          "id": "number",
+          "label": "Number Prefix",
+          "default": "2."
+        },
+        {
+          "type": "textarea",
+          "id": "heading_text",
+          "label": "Heading Text",
+          "default": "If you have the following conditions:"
+        },
+        {
+          "type": "text",
+          "id": "bullet_1",
+          "label": "Bullet 1"
+        },
+        {
+          "type": "text",
+          "id": "bullet_2",
+          "label": "Bullet 2"
+        },
+        {
+          "type": "text",
+          "id": "bullet_3",
+          "label": "Bullet 3"
+        },
+        {
+          "type": "text",
+          "id": "bullet_4",
+          "label": "Bullet 4"
+        },
+        {
+          "type": "text",
+          "id": "bullet_5",
+          "label": "Bullet 5"
+        },
+        {
+          "type": "text",
+          "id": "bullet_6",
+          "label": "Bullet 6"
+        },
+        {
+          "type": "text",
+          "id": "bullet_7",
+          "label": "Bullet 7"
+        },
+        {
+          "type": "text",
+          "id": "bullet_8",
+          "label": "Bullet 8"
+        },
+        {
+          "type": "text",
+          "id": "bullet_9",
+          "label": "Bullet 9"
+        },
+        {
+          "type": "text",
+          "id": "bullet_10",
+          "label": "Bullet 10"
+        },
+        {
+          "type": "text",
+          "id": "bullet_11",
+          "label": "Bullet 11"
+        },
+        {
+          "type": "text",
+          "id": "bullet_12",
+          "label": "Bullet 12"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Usage Instructions",
+      "blocks": [
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "1.",
+            "text": "The device is designed, versatile & suitable for adults and young children. the Steroid is not suited for use in the elderly. The elderly should consult with a physician prior to use."
+          }
+        },
+        {
+          "type": "text_with_bullets",
+          "settings": {
+            "number": "2.",
+            "heading_text": "If you have the following conditions, do not use the Steroid:",
+            "bullet_1": "Persons with frequent migraines",
+            "bullet_2": "Persons with Epilepsy/Seizures",
+            "bullet_3": "Persons with fragile skin/disability",
+            "bullet_4": "Persons with known problems or frequent loss of hair",
+            "bullet_5": "Persons with physical fatigue, skin surface, Persons with increased resting heart problems"
+          }
+        },
+        {
+          "type": "text_with_bullets",
+          "settings": {
+            "number": "3.",
+            "heading_text": "If you have the following conditions, do ask your the Steroid's advice directed by a physician's:",
+            "bullet_1": "Persons with HIV/AIDS",
+            "bullet_2": "Persons with Internal pacemakers (defibrillator)",
+            "bullet_3": "Persons with Arthritis/Lupus/other Disorders/Alzheimer/Dementia/ALS/Multiple Sclerosis, some conditions, and it's Spine/Sclerosis [MS]",
+            "bullet_4": "Persons with bipolar surgery",
+            "bullet_5": "Persons with diabetes",
+            "bullet_6": "Persons with High blood pressure (Hypertension)",
+            "bullet_7": "Infants",
+            "bullet_8": "Persons who are pregnant/Pregnancy",
+            "bullet_9": "Persons who recently received radiation/chemo therapy",
+            "bullet_10": "Persons with surgery or a recent implant"
+          }
+        },
+        {
+          "type": "text_with_bullets",
+          "settings": {
+            "number": "4.",
+            "heading_text": "If you have the following conditions, use the Steroid with extra care (hard supervision only):",
+            "bullet_1": "Persons with Fever",
+            "bullet_2": "Persons with local swelling",
+            "bullet_3": "Persons with Brown/Red spots/skin/rash"
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "5.",
+            "text": "Do not use my Steroid if your skin is 'tanned' or its impact has not been long time ago."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "6.",
+            "text": "If it gets wet, do not reuse the Steroid/do not use while dripping."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "7.",
+            "text": "If using the Steroid for a long period of time, check your skin as some areas may show signs of redness or blisters. Stop using the Steroid if blisters or lesions occur."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "8.",
+            "text": "If using the Steroid for a long period of time, check your skin turns or a sore/area/skin marks or blisters, stop using the Steroid if blisters or lesions occur."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "9.",
+            "text": "Keep the Steroid away from sharp objects. Do not allow anything to puncture the body of the Steroid."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "10.",
+            "text": "Do not pull on the power cord, controller or the connecting port of the controller and Steroid."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "11.",
+            "text": "Do not use the Steroid for any purpose other than its intended therapy."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "12.",
+            "text": "Do not alter, change or disassemble the product."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "13.",
+            "text": "Before using the product, inspect the power cord for visible surface/there is no damage to it."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "14.",
+            "text": "Do not plug the Steroid into a power strip with other devices. Problems may occur. Plug the Steroid into a dedicated outlet."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "15.",
+            "text": "Stop using the Steroid if it is not functioning properly."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "16.",
+            "text": "If there is a power outage, turn off the power cord and disconnect the plug."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "17.",
+            "text": "If you're unsure/self harm of the Steroid, plugging it/and consult with a physician."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "18.",
+            "text": "Do not drop items or objects on the Steroid exterior."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "19.",
+            "text": "Any person that is tall or going to/beyond abdomen should consult with a physician before using the Steroid."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "20.",
+            "text": "Do not use the Steroid if you have any serious matter."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "21.",
+            "text": "It is advised to set to 40° - 48°F to 86° - 95°F, the temperature below extreme cold if using the Steroid for a long period of time. Do NOT overate."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "22.",
+            "text": "Allow the Steroid/battery to run/stopping. It and store it in a rest room at over use condition, humidity."
+          }
+        },
+        {
+          "type": "text_item",
+          "settings": {
+            "number": "23.",
+            "text": "Unpacking the Steroid: a/the device step. If there a moment to remove the parts in the Steroid's surface/exterior, clean and dry them to wrap the exterior."
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

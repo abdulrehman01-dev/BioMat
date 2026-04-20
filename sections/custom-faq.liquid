@@ -1,0 +1,357 @@
+<section class="custom-faq-section{% if section.settings.container-width %} hdt-container {% endif %}">
+  {% if section.settings.main_image != blank %}
+    <div class="img-div">
+      <img src="{{ section.settings.main_image | img_url: 'master' }}">
+    </div>
+  {% endif %}
+  <div class="container cont-div">
+    <h2>{{ section.settings.title }}</h2>
+    <div class="faq-items">
+      {% for block in section.blocks %}
+        <div class="faq-item">
+          <div class="faq-question" data-accordion="toggle">
+            <span class="plus-minus"
+              ><img src="https://cdn.shopify.com/s/files/1/0682/2104/2983/files/Frame_38.svg?v=1746537820"
+            ></span>
+            {{ block.settings.question }}
+          </div>
+          <div
+            class="faq-answer"
+            style="{% if section.settings.open_collap %}display: block !important;{% else %}display: none;{% endif %}"
+          >
+            <p>{{ block.settings.answer }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+    {% if section.settings.bottom_btn_txt != blank %}
+      <div class="btn-div">
+        <a
+          href="{{ section.settings.bottom_btn_link }}"
+          class="hdt-btn faq-btm-btn hdt-mt-btn hdt-text-lg hdt-oh hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn-solid hdt-font-bold"
+        >
+          {{- section.settings.bottom_btn_txt -}}
+        </a>
+      </div>
+    {% endif %}
+  </div>
+</section>
+<style>
+      #shopify-section-{{ section.id }} .faq-btm-btn {
+        background: #472353;
+    }
+      #shopify-section-{{ section.id }} .custom-faq-section .container {
+            max-width: 70%;
+            margin: 0 auto;
+      }
+          #shopify-section-{{ section.id }}  {
+          background-color:{{section.settings.background}};
+          color: #fff;
+          padding: 80px 40px;
+        }
+
+        #shopify-section-{{ section.id }} .custom-faq-section h2 {
+          text-align: center;
+          margin-bottom: 50px;
+          color: {{section.settings.textcolor}};
+          font-family: Literaturnaya;
+          font-size: 52px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 65px; /* 65px */
+          letter-spacing: -4.16px;
+
+        }
+
+        #shopify-section-{{ section.id }} .custom-faq-section .faq-items {
+
+          max-width: 100%;
+          margin: 0 auto;
+        }
+
+        #shopify-section-{{ section.id }} .custom-faq-section .faq-item {
+        margin-bottom: {{ section.settings.margin-bottom}}px;
+              padding-bottom: 15px;
+      border-bottom: 1px solid #dfd6d0;
+        }
+
+
+        #shopify-section-{{ section.id }} .custom-faq-section .faq-question {
+          font-size: 24px;
+          font-family: "Boston";
+          font-weight: 600;
+          padding: 10px 0px;
+          background-color: {{section.settings.faqbackground}};
+          color:  {{section.settings.textfaqbackground}};
+          cursor: pointer;
+          display: flex;
+          flex-direction: row-reverse;
+          justify-content: space-between;
+          align-items: center;
+          gap: 20px;
+          border-radius: 20px;
+        }
+
+        #shopify-section-{{ section.id }} .custom-faq-section .faq-answer {
+          font-size: 20px;
+          font-family: futura-pt, sans-serif;
+          padding: 20px 20px 20px 0;
+          background-color: {{section.settings.faqbackground}};
+          display: none;
+          color: {{section.settings.textfaqbackground}};
+          color: rgb(71 35 83 / 74%) !important;
+          border-radius: 0 0 20px 20px;
+
+        }
+
+        #shopify-section-{{ section.id }} .custom-faq-section .plus-minus {
+          font-size: 22px;
+          color: #000;
+          width: 9%;
+        display: flex;
+        justify-content: flex-end;
+        }
+
+      #shopify-section-{{ section.id }} .custom-faq-section .faq-item.closed .faq-question {
+        border-radius: 20px;
+      }
+
+      /* Border-radius for the open state */
+      #shopify-section-{{ section.id }} .custom-faq-section .faq-item.open .faq-question {
+        border-radius: 20px 20px 0 0; /* Rounded corners for the top */
+      }
+      #shopify-section-{{ section.id }} .custom-faq-section .faq-item.open .faq-answer {
+      display: block; /* Show when open */
+    }
+    /* #shopify-section-{{ section.id }} .faq-item .arrow-icon {
+      display: inline-block;
+      transition: transform 0.3s ease;
+    } */
+  #shopify-section-{{ section.id }} .faq-item .plus-minus img {
+      transform: rotate(180deg);
+    }
+
+    #shopify-section-{{ section.id }} .faq-item.open .plus-minus img {
+      transform: rotate(0deg);
+    }
+
+    {% if section.settings.main_image != blank %}
+    #shopify-section-{{ section.id }} section.custom-faq-section {
+        display: flex;
+        width: 100%;
+        gap: 20px;
+      flex-direction: row-reverse;
+    }
+    #shopify-section-{{ section.id }} .img-div {
+        width: 48%;
+    }
+      @media (max-width:768px){
+    #shopify-section-{{ section.id }} section.custom-faq-section {
+
+      flex-direction: column;
+    }
+        #shopify-section-{{ section.id }} .img-div {
+        width: 100%;
+    }
+      }
+    {% endif %}
+    @media (max-width: 768px) {
+       #shopify-section-{{ section.id }} .custom-faq-section .container {
+            max-width: 96%;
+      }
+       #shopify-section-{{ section.id }} .custom-faq-section {
+            padding: 40px 0;
+            margin: -3px 0px;
+      }
+       #shopify-section-{{ section.id }} .custom-faq-section h2 {
+              font-size: 31px;
+              letter-spacing: -3.16px;
+       }
+       #shopify-section-{{ section.id }}  {
+            padding: 20px;
+       }
+      #shopify-section-{{ section.id }} .custom-faq-section .faq-question {
+          font-size: 16px;
+      }
+    }
+
+      {% if section.settings.custom-width %}
+      @media (min-width:769px){
+         #shopify-section-{{ section.id }}  {
+          padding: 100px 0px;
+        }
+        #shopify-section-{{ section.id }} .custom-faq-section .faq-items {
+          max-width: 80%;
+          margin: 0 auto;
+        }
+       #shopify-section-{{ section.id }} .custom-faq-section .container {
+            max-width: 50%;
+            margin: 0 auto;
+            width: 100%;
+       }
+       #shopify-section-{{ section.id }} .img-div {
+        width: 50%;
+      }
+      #shopify-section-{{ section.id }} .btn-div {
+        max-width: 80%;
+        margin: 0 auto;
+      }
+      #shopify-section-{{ section.id }} .custom-faq-section h2 {
+        text-align: left;
+        max-width: 80%;
+        margin: 0 auto 50px;
+      }
+      }
+      {% endif %}
+</style>
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+  $(document).ready(function() {
+    $('[data-accordion="toggle"]').on('click', function() {
+      var $faqItem = $(this).closest('.faq-item');
+      var $answer = $faqItem.find('.faq-answer');
+
+
+      if ($answer.is(':visible')) {
+        $answer.slideUp(400); // Slide up
+        $faqItem.removeClass('open').addClass('closed'); // Update class
+
+      } else {
+        $answer.slideDown(400); // Slide down
+        $faqItem.removeClass('closed').addClass('open'); // Update class
+
+      }
+    });
+  });
+</script>
+<!--
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $('[data-accordion="toggle"]').on('click', function () {
+        var $faqItem = $(this).closest('.faq-item');
+        var $answer = $faqItem.find('.faq-answer');
+
+        // Close all others
+        $('.faq-item').not($faqItem).each(function () {
+          $(this).removeClass('open').addClass('closed');
+          $(this).find('.faq-answer').slideUp(300);
+        });
+
+        // Toggle current
+        if ($faqItem.hasClass('open')) {
+          $faqItem.removeClass('open').addClass('closed');
+          $answer.slideUp(400);
+        } else {
+          $faqItem.removeClass('closed').addClass('open');
+          $answer.slideDown(400);
+        }
+      });
+    });
+  </script>
+-->
+
+{% schema %}
+{
+  "name": "custom faq",
+  "settings": [
+    {
+      "type": "image_picker",
+      "id": "main_image",
+      "label": "Main Image",
+    },
+    {
+      "type": "color",
+      "id": "background",
+      "label": "Background",
+    },
+    {
+      "type": "color",
+      "id": "textcolor",
+      "label": "Text Color",
+    },
+     {
+      "type": "color",
+      "id": "faqbackground",
+      "label": "Faq Background",
+    },
+      {
+      "type": "color",
+      "id": "textfaqbackground",
+      "label": "Faq text color",
+    },
+    {
+      "type": "textarea",
+      "id": "title",
+      "label": "FAQ Section Title",
+      "default": "FAQ"
+    },
+    {
+          "type": "range",
+          "id": "margin-bottom",
+          "min": 0,
+          "max": 59,
+          "step": 1,
+          "unit": "px",
+          "default": 20,
+          "label": "margin bottom"
+        },
+    {
+      "type": "text",
+      "id": "bottom_btn_txt",
+      "label": "Button Text",
+    },
+    {
+      "type": "url",
+      "id": "bottom_btn_link",
+      "label": "Button link",
+    },
+    {
+      "type": "checkbox",
+      "id": "custom-width",
+      "label": "Custom Width",
+      "default":false
+    },
+    {
+      "type": "checkbox",
+      "id": "container-width",
+      "label": "Container Width",
+      "default":true
+    },
+    {
+      "type": "checkbox",
+      "id": "open_collap",
+      "label": "All Open collapsable",
+      "default": false
+    },
+
+
+  ],
+  "blocks": [
+    {
+      "type": "faq",
+      "name": "FAQ Item",
+      "settings": [
+        {
+          "type": "text",
+          "id": "question",
+          "label": "FAQ Question",
+          "default": "What is your question?"
+        },
+        {
+          "type": "textarea",
+          "id": "answer",
+          "label": "FAQ Answer",
+          "default": "Here is the answer to your question."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "custom faq",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

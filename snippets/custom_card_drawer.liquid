@@ -1,0 +1,398 @@
+<!-- Custom Cart Drawer — PayPal Only -->
+
+<div id="drawer-overlay" class="drawer-overlay hidden"></div>
+
+<div id="custom-cart-drawer" class="custom-cart-drawer hidden">
+  <div class="drawer-header">
+    <h3>Your Cart (<span class="cart-count">0</span>)</h3>
+    <button id="drawer-close">
+      <svg part="hdt-close-icon" class="hdt-icon hdt-icon-close" role="presentation" fill="none" focusable="false" width="16" height="16" viewBox="0 0 16 16">
+        <path d="M16 1.4L14.6 0L8 6.6L1.4 0L0 1.4L6.6 8L0 14.6L1.4 16L8 9.4L14.6 16L16 14.6L9.4 8L16 1.4Z" fill="currentColor"></path>
+      </svg>
+    </button>
+  </div>
+  <div class="drawer-content">
+    <div id="drawer-items"></div>
+    <div class="drawer-footer">
+      <div class="subtotal">
+        Subtotal: <span id="drawer-subtotal">$0.00 USD</span>
+      </div>
+      <div id="paypal-button-container"></div>
+      <div id="paypal-success-msg" class="paypal-success-msg hidden"></div>
+    </div>
+  </div>
+</div>
+
+<style>
+  span#cart-count {
+    line-height: 18px;
+    height: 18px;
+    min-width: 18px;
+    text-align: center;
+    padding: 0 3px;
+    font-size: 10px;
+    font-weight: 500;
+    border-radius: var(--rounded-full);
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    display: block;
+    overflow: hidden;
+    position: absolute;
+    z-index: 2;
+    top: -8px;
+    right: -10px;
+    color: var(--color-light, #ffffff);
+    background-color: rgb(var(--color-accent));
+  }
+  .drawer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 9998;
+    transition: opacity 0.3s ease-in-out;
+  }
+  .drawer-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .varient_details { color: black; font-weight: 600; }
+  .title_and_price div { color: black; font-weight: 600; }
+  .title_and_price { display: flex; align-items: center; justify-content: space-between; }
+  .hdt-product-New select { color: black; border: 1px solid; padding: 3px 10px; border-radius: 19px; font-size: 14px; }
+  .hdt-product-New { display: flex; flex-direction: column; align-items: stretch; align-content: center; width: 100%; gap: 10px; }
+  div#custom-cart-drawer h3 { font-size: 26px; font-weight: 700; font-family: 'Boston'; }
+  .custom-add-to-cart { padding: 9px 0; background: #472453 !important; color: #fff !important; border: none !important; border-radius: 20px; cursor: pointer; width: 100%; font-size: 15px; font-weight: 600; }
+  .custom-cart-drawer { position: fixed; right: 0; top: 0; height: 100%; width: 100%; max-width: 480px; padding: 0 20px; background: #fef6db; box-shadow: -2px 0 10px rgba(0,0,0,0.1); z-index: 9999; transform: translateX(100%); transition: transform 0.3s ease-in-out; }
+  .custom-cart-drawer:not(.hidden) { transform: translateX(0); }
+  .drawer-header { display: flex; justify-content: space-between; align-items: center; padding: 15px 0; font-weight: 700; font-size: 22px; color: #472453; border-bottom: 1px solid #e0e0e0; }
+  .drawer-content { padding: 20px 0; overflow-y: auto; height: calc(100% - 70px); display: flex; flex-direction: column; justify-content: space-between; }
+  .drawer-item { display: flex; align-items: center; margin-bottom: 15px; }
+  .drawer-item img { width: 80px; height: 80px; object-fit: contain; border-radius: 6px; border: 1px solid #472353; }
+  .drawer-item .details { flex-grow: 1; margin-left: 10px; font-size: 14px; }
+  .drawer-item .details strong { display: block; font-weight: 600; font-size: 16px; margin-bottom: 4px; color: #000; }
+  .quantity-selector { display: flex; align-items: center; justify-content: space-around; min-width: 8.6rem; width: 8.6rem; height: 3rem; background: rgb(var(--color-background2)); border: 1px solid #e5ddc5; border-radius: 5px; }
+  .drawer-item .remove-item { background: none !important; border: none !important; cursor: pointer; }
+  .drawer-footer { padding: 20px 0 10px; border-top: 1px solid #ccc; background: #fff6dc; display: flex; flex-direction: column; gap: 12px; }
+  .subtotal { font-weight: 700; font-size: 16px; color: #472453; display: flex; justify-content: space-between; }
+  #paypal-button-container { width: 100%; min-height: 50px; }
+  .paypal-success-msg { background: #e6f9ec; color: #2d7a3f; border: 1px solid #a3d9b1; border-radius: 10px; padding: 14px; text-align: center; font-weight: 600; font-size: 14px; }
+  .paypal-success-msg.hidden { display: none; }
+  .drawer-item .qty-controls { display: flex; align-items: center; justify-content: space-between; margin-top: 5px; color: black; font-weight: 600; }
+  .drawer-item .qty-controls span { margin: 0 8px; }
+  .template-financing-options .hidecarticon { display: none; }
+  .template-financing-options .drawer-float-btn { display: block !important; color: rgb(var(--color-foreground)); }
+  .template-open-box-deals .hidecarticon { display: none; }
+  .template-open-box-deals .drawer-float-btn { display: block !important; color: rgb(var(--color-foreground)); }
+</style>
+
+<script src="https://www.paypal.com/sdk/js?client-id=BAAnarXTCkyDcLYqSPNVYRfCh3RPo8nGbL2dXC6g6xehvLqe6G-qcwDb63tMw9fM7PR1NHlPjQCPR7fTYA&currency=USD&intent=capture&disable-funding=card,credit,venmo" defer></script>
+
+<script>
+  // ─── Variant ID Resolution ────────────────────────────────────────────────
+  const variantCache = {};
+
+  async function resolveVariantId(btn) {
+    const wrapper = btn.closest('.hdt-product-New');
+
+    if (btn.dataset.variantId && /^\d+$/.test(btn.dataset.variantId))
+      return btn.dataset.variantId;
+
+    const select = wrapper && wrapper.querySelector('select');
+    if (select && select.value && /^\d+$/.test(select.value))
+      return select.value;
+
+    const variantLabel = (select && select.value) || btn.dataset.variant || '';
+    const handle = btn.dataset.handle;
+    if (!handle) { console.error('[Cart] No handle on button.'); return null; }
+
+    if (!variantCache[handle]) {
+      try {
+        const res = await fetch(`/products/${handle}.js`);
+        if (!res.ok) throw new Error();
+        variantCache[handle] = await res.json();
+      } catch {
+        console.error('[Cart] Could not fetch product:', handle);
+        return null;
+      }
+    }
+
+    const variants = variantCache[handle].variants;
+    if (!variants?.length) return null;
+
+    if (variantLabel) {
+      const matched = variants.find(v =>
+        v.title === variantLabel || v.options.some(o => o === variantLabel)
+      );
+      if (matched?.available) return String(matched.id);
+    }
+
+    const fallback = variants.find(v => v.available) || variants[0];
+    return String(fallback.id);
+  }
+
+  // ─── Shopify Cart API ─────────────────────────────────────────────────────
+
+  async function shopifyGetCart() {
+    return fetch('/cart.js').then(r => r.json());
+  }
+
+  async function shopifyAddItem(variantId, quantity = 1) {
+    const res = await fetch('/cart/add.js', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ items: [{ id: Number(variantId), quantity }] })
+    });
+    if (!res.ok) { const e = await res.json(); throw new Error(e.description); }
+    return res.json();
+  }
+
+  async function shopifyUpdateItem(key, quantity) {
+    return fetch('/cart/change.js', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: key, quantity })
+    }).then(r => r.json());
+  }
+
+  async function shopifyClearCart() {
+    return fetch('/cart/clear.js', { method: 'POST' });
+  }
+
+  // ─── Cart Count ───────────────────────────────────────────────────────────
+
+  function updateCartCountFrom(cart) {
+    document.querySelectorAll('.cart-count').forEach(el => el.textContent = cart.item_count);
+  }
+
+  async function updateCartCount() {
+    updateCartCountFrom(await shopifyGetCart());
+  }
+
+  // ─── Drawer UI ────────────────────────────────────────────────────────────
+
+  async function updateDrawer() {
+    const cart = await shopifyGetCart();
+    const drawer = document.getElementById('drawer-items');
+    const subtotal = document.getElementById('drawer-subtotal');
+    const ppContainer = document.getElementById('paypal-button-container');
+
+    drawer.innerHTML = '';
+
+    if (cart.items.length === 0) {
+      drawer.innerHTML = '<p style="text-align:center;color:#472453;padding:20px 0;">Your cart is empty.</p>';
+      ppContainer.style.visibility = 'hidden';
+    } else {
+      ppContainer.style.visibility = 'visible';
+      cart.items.forEach(item => {
+        const lineTotal = (item.final_line_price / 100).toFixed(2);
+        drawer.innerHTML += `
+          <div class="drawer-item">
+            <img src="${item.image}" alt="${item.product_title}" />
+            <div class="details">
+              <div class="title_and_price">
+                <strong>${item.product_title}</strong>
+                <div>$${lineTotal} USD</div>
+              </div>
+              <div class="varient_details">${item.variant_title && item.variant_title !== 'Default Title' ? 'Variant: ' + item.variant_title : ''}</div>
+              <div class="qty-controls">
+                <div class="quantity-selector">
+                  <button class="qty-decrease" data-key="${item.key}" data-qty="${item.quantity}">-</button>
+                  <span>${item.quantity}</span>
+                  <button class="qty-increase" data-key="${item.key}" data-qty="${item.quantity}">+</button>
+                </div>
+                <button class="remove-item" data-key="${item.key}">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="21" viewBox="0 0 20 21" fill="none">
+                    <path d="M2.5 5.49999H17.5M15.8333 5.49999V17.1667C15.8333 18 15 18.8333 14.1667 18.8333H5.83333C5 18.8333 4.16667 18 4.16667 17.1667V5.49999M6.66667 5.49999V3.83332C6.66667 2.99999 7.5 2.16666 8.33333 2.16666H11.6667C12.5 2.16666 13.3333 2.99999 13.3333 3.83332V5.49999" stroke="#FF0808" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>`;
+      });
+    }
+
+    subtotal.textContent = `$${(cart.total_price / 100).toFixed(2)} USD`;
+    updateCartCountFrom(cart);
+  }
+
+  // ─── Drawer Open / Close ──────────────────────────────────────────────────
+
+  function openDrawer() {
+    document.getElementById('custom-cart-drawer').classList.remove('hidden');
+    document.getElementById('drawer-overlay').classList.remove('hidden');
+    updateDrawer();
+  }
+
+  function closeDrawer() {
+    document.getElementById('custom-cart-drawer').classList.add('hidden');
+    document.getElementById('drawer-overlay').classList.add('hidden');
+  }
+
+  // ─── Add to Cart ──────────────────────────────────────────────────────────
+
+  async function handleCartButtonClick(target) {
+    const btn = target.closest('.custom-add-to-cart');
+    btn.disabled = true;
+    btn.innerHTML = '<span>Adding...</span>';
+    try {
+      const variantId = await resolveVariantId(btn);
+      if (!variantId) throw new Error('Could not resolve variant ID.');
+      await shopifyAddItem(variantId, 1);
+      openDrawer();
+      btn.innerHTML = '<span>Add to cart +</span>';
+      btn.disabled = false;
+    } catch (err) {
+      console.error('[Cart] Failed:', err.message);
+      btn.innerHTML = '<span>Error – try again</span>';
+      setTimeout(() => { btn.innerHTML = '<span>Add to cart +</span>'; btn.disabled = false; }, 2000);
+    }
+  }
+
+  // ─── Qty Controls ─────────────────────────────────────────────────────────
+
+  async function handleQtyChange(target) {
+    const btn = target.closest('.qty-increase, .qty-decrease');
+    const currentQty = parseInt(btn.dataset.qty, 10);
+    const newQty = btn.classList.contains('qty-increase') ? currentQty + 1 : Math.max(0, currentQty - 1);
+    await shopifyUpdateItem(btn.dataset.key, newQty);
+    updateDrawer();
+  }
+
+  async function handleRemoveItem(target) {
+    await shopifyUpdateItem(target.closest('.remove-item').dataset.key, 0);
+    updateDrawer();
+  }
+
+  // ─── PayPal Direct Checkout ───────────────────────────────────────────────
+
+  function initPayPalButton() {
+    if (!window.paypal) { 
+      setTimeout(initPayPalButton, 500); 
+      return; 
+    }
+
+    const container = document.getElementById('paypal-button-container');
+    if (!container) return;
+
+    container.innerHTML = '';
+
+    paypal.Buttons({
+
+      // 🔒 FORCE ONLY PAYPAL (no card button)
+      fundingSource: paypal.FUNDING.PAYPAL,
+
+      style: {
+        layout: 'vertical',
+        color:  'gold',
+        shape:  'pill',
+        label:  'paypal',
+        height: 50
+      },
+
+      createOrder: async function(data, actions) {
+        const cart = await shopifyGetCart();
+        if (cart.item_count === 0) {
+          alert('Your cart is empty.');
+          return;
+        }
+
+        const itemTotal = (cart.total_price / 100).toFixed(2);
+
+        const items = cart.items.map(item => ({
+          name: item.product_title + 
+            (item.variant_title && item.variant_title !== 'Default Title'
+              ? ' — ' + item.variant_title
+              : ''),
+          sku: String(item.variant_id),
+          quantity: String(item.quantity),
+          unit_amount: {
+            currency_code: 'USD',
+            value: (item.final_price / 100).toFixed(2)
+          },
+          category: 'PHYSICAL_GOODS'
+        }));
+
+        return actions.order.create({
+          intent: 'CAPTURE',
+          application_context: {
+            brand_name: window.Shopify?.shop || window.location.hostname,
+            shipping_preference: 'GET_FROM_FILE',
+            user_action: 'PAY_NOW'
+          },
+          purchase_units: [{
+            amount: {
+              currency_code: 'USD',
+              value: itemTotal,
+              breakdown: {
+                item_total: {
+                  currency_code: 'USD',
+                  value: itemTotal
+                }
+              }
+            },
+            items
+          }]
+        });
+      },
+
+      onApprove: async function(data, actions) {
+
+        container.innerHTML =
+          '<p style="text-align:center;color:#472453;font-weight:600;padding:10px 0;">Processing payment…</p>';
+
+        try {
+          const details = await actions.order.capture();
+          const payerName = details.payer.name.given_name;
+
+          await shopifyClearCart();
+          updateCartCount();
+
+          document.getElementById('drawer-items').innerHTML =
+            '<p style="text-align:center;color:#472453;padding:20px 0;">Your cart is empty.</p>';
+
+          document.getElementById('drawer-subtotal').textContent = '$0.00 USD';
+
+          container.style.display = 'none';
+
+          const successMsg = document.getElementById('paypal-success-msg');
+          successMsg.innerHTML =
+            `✅ Payment successful! Thank you, ${payerName}. Your order is confirmed.`;
+          successMsg.classList.remove('hidden');
+
+        } catch (err) {
+          console.error('[PayPal] Capture failed:', err);
+          alert('Payment could not be completed. Please try again.');
+          initPayPalButton();
+        }
+      },
+
+      onError: function(err) {
+        console.error('[PayPal] Error:', err);
+        alert('Something went wrong with PayPal. Please refresh and try again.');
+      },
+
+      onCancel: function() {
+        console.log('[PayPal] Cancelled by user.');
+      }
+
+    }).render('#paypal-button-container');
+  }
+
+  // ─── Event Delegation ─────────────────────────────────────────────────────
+
+  document.addEventListener('click', function(e) {
+    const t = e.target;
+    if (t.closest('.custom-add-to-cart'))               handleCartButtonClick(t);
+    else if (t.closest('.qty-increase, .qty-decrease'))  handleQtyChange(t);
+    else if (t.closest('.remove-item'))                  handleRemoveItem(t);
+    else if (t.closest('#drawer-close'))                 closeDrawer();
+    else if (t.closest('.open-cart-drawer, .open_card')) openDrawer();
+    else if (t.id === 'drawer-overlay')                  closeDrawer();
+  });
+
+  document.addEventListener('DOMContentLoaded', () => {
+    updateDrawer();
+    updateCartCount();
+    initPayPalButton();
+  });
+</script>

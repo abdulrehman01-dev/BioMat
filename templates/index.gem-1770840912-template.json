@@ -1,0 +1,1983 @@
+{
+  "sections": {
+    "c28ddbdb-d0df-4b86-9b0a-674df42ecc5c": {
+      "type": "slideshow",
+      "blocks": {
+        "913c17cf-d084-4946-bcfd-30a96e29f8e2": {
+          "type": "slide_base",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Hero-biomat.png",
+            "image_mb": "shopify:\/\/shop_images\/Hero_2_77f7a4b1-17d3-4cdf-b322-3258fae82ff5.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "scheme-3",
+            "sub-title": "",
+            "heading": "You’ve Tried <span class=\"italic-word\"> Everything<\/span>.<br> Now Try What Actually <span class=\"italic-word\"> Works<\/span>",
+            "heading_fs": "h3",
+            "heading_fw": "normal",
+            "sub_heading": "4-in-1 Therapy: Reduce Stress, Relieve Pain, Sleep Better, and Boost Energy—All in One Simple Tool.️️️️️ Loved by Millions!",
+            "sub_heading_fs": "h6",
+            "sub_heading_fw": "normal",
+            "btn_label": "SHOP",
+            "btn_link": "https:\/\/biomat.com\/collections\/all",
+            "target": false,
+            "btn_size": "lg",
+            "btn_style": "solid",
+            "btn_fw": "semibold",
+            "btn_icon": "none",
+            "btn2_label": "LEARN",
+            "btn2_link": "https:\/\/biomat.com\/pages\/learn-1",
+            "target2": false,
+            "btn2_size": "lg",
+            "btn2_style": "outline",
+            "btn2_fw": "semibold",
+            "btn2_icon": "none",
+            "bottom-des-text": "",
+            "rating_img": "shopify:\/\/shop_images\/rating-stars.png",
+            "rating_txt": "<p><strong>Trusted for 25+ Years<br\/><\/strong>Loved by Millions!<\/p>",
+            "content_position": "start",
+            "alignment": "left",
+            "hide_subtext_mb": false,
+            "content_position_mb": "center",
+            "alignment_mb": "left"
+          }
+        }
+      },
+      "block_order": [
+        "913c17cf-d084-4946-bcfd-30a96e29f8e2"
+      ],
+      "custom_css": [
+        ".hdt-slideshow .slide-item_base .hdt-slide_subheading {color: rgb(var(--color-foreground));}",
+        "@media (min-width: 1000px) {.hdt-slide_heading {margin-top: 75px; }}"
+      ],
+      "settings": {
+        "full_width": true,
+        "item_round": "rounded",
+        "image_height": "fixed",
+        "fixed_height": 770,
+        "image_height_mb": "fixed",
+        "fixed_height_mb": 540,
+        "color_scheme": "",
+        "loop": true,
+        "auto_play": 0,
+        "pause_hover": false,
+        "navUI": false,
+        "dotUI": true,
+        "dot_style": "bg_active",
+        "dot_direction": "horizontal",
+        "dot_align": "center",
+        "dot_space": 57,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 75
+      }
+    },
+    "icon_box_hNA8BT": {
+      "type": "icon-box",
+      "blocks": {
+        "item_MHHMCn": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "none",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/Vector.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>30 Day Money Back <br\/>Guarantee<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_RGMNa9": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "box",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/Vector_c68b73d5-5107-418e-a268-8a11534abf5d.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>Free Shipping <br\/>to USA \/ Canada<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_w6R9mg": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "box",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/Vector_66d3ca31-0457-402d-ade2-08ae499316ea.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>FSA\/HSA Eligible<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_wykLUf": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "payment",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/Vector_3dbeb0a1-141f-46b8-8daf-02518e4d4d5e.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>3 Year Warranty<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_nbB9Db": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "return",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/Group_1000005990.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>FDA 510(k) <br\/>Medical Device<\/p>",
+            "adding_border": false
+          }
+        }
+      },
+      "block_order": [
+        "item_MHHMCn",
+        "item_RGMNa9",
+        "item_w6R9mg",
+        "item_wykLUf",
+        "item_nbB9Db"
+      ],
+      "custom_css": [
+        ".hdt-icon-box__icon-image img {object-fit: contain;}"
+      ],
+      "settings": {
+        "background-color": "",
+        "background-color_full": "",
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_heading2": "",
+        "heading_size2": "h4",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "sec_subheading2": "",
+        "subheading_size2": "lg",
+        "heading_reverse": false,
+        "heading_gap": 29,
+        "sec_heading_spacing": 30,
+        "sec_subheading_btm": "",
+        "sec_subheading_btm2": "",
+        "subheading_size_btm": "lg",
+        "h_btm_btn_text": "",
+        "h_btm_btn_link": "",
+        "h_btm_btn_bgcolor_1st": "#000000",
+        "h_btm_btn_txtcolor_1st": "#ffffff",
+        "h_btm_btn_text2": "",
+        "h_btm_btn_link2": "",
+        "btm_btn_text": "SHOP NOW",
+        "btm_btn_link": "",
+        "btm_btn_bgcolor": "#000000",
+        "btm_btn_txtcolor": "#ffffff",
+        "icon_pos_center": true,
+        "icon_pos_center_mb": true,
+        "icon_circle": false,
+        "space_icon_heading": "small",
+        "size_heading": "small",
+        "heading_uppercase": false,
+        "space_heading_content": "small",
+        "col_dk": "5",
+        "col_tb": "2",
+        "col_mb": "2",
+        "carousel_mobile": true,
+        "border_style": "2",
+        "fullwidth": true,
+        "boxed_fullwidth": true,
+        "color_scheme": "scheme-cbfc5c45-f4bd-461f-a469-3c77187885f3",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_rate": 75
+      }
+    },
+    "banner_ayMFHG": {
+      "type": "banner",
+      "blocks": {
+        "banner_3_BEcTHb": {
+          "type": "banner_3",
+          "settings": {
+            "product": "biomat-professional",
+            "show_variants": false,
+            "image": "shopify:\/\/shop_images\/image_-_2025-05-01T131305.793.png",
+            "color_scheme": "scheme-3",
+            "banner_url": "",
+            "banner_target": false,
+            "sub_heading": "",
+            "sub_heading_fs": "base",
+            "sub_heading_fw": "bold",
+            "sub_heading_space": 12,
+            "heading": "BioMat® Professional",
+            "price": "1950",
+            "heading_fs": "h4",
+            "heading_fw": "normal",
+            "heading_space": 18,
+            "desc": "The BioMat® Professional is ideal for whole body sessions at home or from your professional treatment table. BioMat® combines the benefits of Far Infrared Rays, Negative Ions, and the superconducting properties of pure Amethyst to offer a unique therapeutic experience.",
+            "des_space": 28,
+            "btn_label": "SHOP",
+            "btn_link": "shopify:\/\/products\/biomat-professional",
+            "show_pdf": false,
+            "title": "Product Manual",
+            "description_product": "Learn how to use this product with our detailed guide.",
+            "pdf_link": "",
+            "pdf_label": "Download PDF",
+            "target": false,
+            "btn_size": "xl",
+            "btn_style": "solid",
+            "btn_fw": "semibold",
+            "btn_icon": "none",
+            "content_position": "end-start",
+            "alignment": "left",
+            "content_position_mb": "end-start",
+            "alignment_mb": "left"
+          }
+        },
+        "banner_3_3rqJp6": {
+          "type": "banner_3",
+          "settings": {
+            "product": "biomat-mini",
+            "show_variants": false,
+            "image": "shopify:\/\/shop_images\/image_-_2025-05-01T131254.731.png",
+            "color_scheme": "scheme-3",
+            "banner_url": "",
+            "banner_target": false,
+            "sub_heading": "",
+            "sub_heading_fs": "base",
+            "sub_heading_fw": "bold",
+            "sub_heading_space": 12,
+            "heading": "BioMat® Mini",
+            "price": "780",
+            "heading_fs": "h4",
+            "heading_fw": "normal",
+            "heading_space": 18,
+            "desc": "Ideal for smaller spaces or on-the-go therapy, the BioMat® Mini brings all the Infrared, Negative Ion and the superconducting properties of pure Amethyst benefits into a compact, portable size.",
+            "des_space": 28,
+            "btn_label": "SHOP",
+            "btn_link": "shopify:\/\/products\/biomat-mini",
+            "show_pdf": false,
+            "title": "Product Manual",
+            "description_product": "Learn how to use this product with our detailed guide.",
+            "pdf_link": "",
+            "pdf_label": "Download PDF",
+            "target": false,
+            "btn_size": "xl",
+            "btn_style": "solid",
+            "btn_fw": "semibold",
+            "btn_icon": "none",
+            "content_position": "end-start",
+            "alignment": "left",
+            "content_position_mb": "end-start",
+            "alignment_mb": "left"
+          }
+        }
+      },
+      "block_order": [
+        "banner_3_BEcTHb",
+        "banner_3_3rqJp6"
+      ],
+      "settings": {
+        "color_scheme": "scheme-cbfc5c45-f4bd-461f-a469-3c77187885f3",
+        "full_width": false,
+        "boxed_fullwidth": false,
+        "heading_main": "Our <span class=\"italic-word\">Best Sellers<\/span>",
+        "subheading": "",
+        "fix-height_content": true,
+        "col_dk": "2",
+        "row_height": 700,
+        "content_pd_y": 40,
+        "content_pd_x": 40,
+        "space_item": 30,
+        "col_tb": "2",
+        "row_height_tb": 500,
+        "space_item_tb": 15,
+        "row_height_mb": 500,
+        "space_item_mb": 15,
+        "padding_top": 40,
+        "padding_bottom": 70,
+        "padding_rate": 75
+      }
+    },
+    "custom_discount_section_LqyUhM": {
+      "type": "custom-discount-section",
+      "custom_css": [
+        "{z-index: 1; position: relative;}"
+      ],
+      "settings": {
+        "bg_image": "shopify:\/\/shop_images\/Rectangle_405_1.png",
+        "heading": "GET AN\nADDITIONAL\n<b>$100 OFF<\/b>",
+        "description": "<p>You may be eligible for $100 off a BioMat® Professional with the following codes:<\/p><ul><li><strong>HEALTH<\/strong> – For licensed or certified Wellness Professionals<\/li><li><strong>VETERAN<\/strong> – For U.S. military veterans<\/li><li><strong>FIRST<\/strong> – For first responders (EMT, firefighter, police)<\/li><li><strong>SPECTRUM<\/strong> - For individuals on the Autism Spectrum<\/li><\/ul><p>Valid documentation is required to qualify for these discounts.<\/p>",
+        "button_label": "SHOP NOW",
+        "button_link": "shopify:\/\/collections\/all"
+      }
+    },
+    "image_with_text_ddJmnd": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_textarea_Qw9ELE": {
+          "type": "heading_textarea",
+          "settings": {
+            "heading": "You’ve tried <span class=\"italic-word\">everything<\/span> <br>from supplements, therapies, to <br>heating pads and sleep aids,<br>yet the stress and exhaustion don’t go away.",
+            "heading_fs": "h4"
+          }
+        },
+        "heading_textarea_L4ccCg": {
+          "type": "heading_textarea",
+          "settings": {
+            "heading": "Because true recovery happens <br>at <span class=\"italic-word\">a cellular level.<\/span>",
+            "heading_fs": "h4"
+          }
+        },
+        "text_fRcUgz": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Release deep-seated stress & tension—so your <br\/>body can finally reset.<\/li><li>Ease aches & pains with soothing Infrared heat that heals from the inside out.<\/li><li>Recharge your energy naturally—no stimulants, <br\/>no crashes, no side effects.<\/li><li>Sleep deeper, wake up energized, and feel ready <br\/>to take on the day.<\/li><\/ul>"
+          }
+        },
+        "button_tBrFwM": {
+          "type": "button",
+          "settings": {
+            "btn_label": "LEARN HOW IT WORKS",
+            "btn_link": "shopify:\/\/collections\/all",
+            "target": false,
+            "btn_size": "lg",
+            "btn_style": "solid",
+            "btn_fw": "bold",
+            "btn_icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "heading_textarea_Qw9ELE",
+        "heading_textarea_L4ccCg",
+        "text_fRcUgz",
+        "button_tBrFwM"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media (min-width: 1000px) {.hdt-image-with_text .hdt-1_img .hdt-img_group .hdt-img_item:nth-child(1) {grid-column: 1 \/ 13 !important; grid-row: 2 \/ 12 !important; }}",
+        " {margin-top: -80px; z-index: -1; position: relative;}",
+        ".hdt-section-spacing {padding-top: 180px !important;}",
+        "@media (max-width: 768px) {{margin-top: -105px; } .hdt-section-spacing {padding-top: 200px !important; }}",
+        "@media (min-width: 1150px) {.hdt-image-with_text * + .hdt-heading {margin-top: var(--spacing-4) !important; }}",
+        ".hdt-media.hdt-rounded {border-radius: 0 !important;}"
+      ],
+      "settings": {
+        "top_padding": false,
+        "top_heading": "",
+        "top_heading_fs": "h3",
+        "top_subheading": "",
+        "image": "shopify:\/\/shop_images\/Group_1597879277_9d84d388-c4b6-4af6-a556-8ca796bcd329.png",
+        "style_image": "1",
+        "image_effect": "lunc",
+        "color_scheme": "scheme-3",
+        "full_width": false,
+        "boxed_fullwidth": false,
+        "section_btmimg": "shopify:\/\/shop_images\/Group_1597879634_1_be2cca7a-fe1f-45ea-92a0-5ddf6ebf4010.png",
+        "sec_bgimg": "shopify:\/\/shop_images\/Group_1597879634_1_3206fe40-5319-4443-b72b-80edf759a846.png",
+        "sec_bgcolor": "#fff7db",
+        "image_last": false,
+        "content_position": "center",
+        "alignment": "left",
+        "content_pl": 30,
+        "cs_stytle_grid": true,
+        "ul_check_icons": false,
+        "bgimg_cover_mbl": false,
+        "image_last_mb": false,
+        "content_position_mb": "center",
+        "alignment_mb": "left",
+        "padding_top": 100,
+        "padding_bottom": 80,
+        "padding_rate": 75
+      }
+    },
+    "image_with_text_yDEigY": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_textarea_eNaayU": {
+          "type": "heading_textarea",
+          "settings": {
+            "heading": "You’ve tried <span class=\"italic-word\">everything<\/span> <br>from supplements, therapies, to <br>heating pads and sleep aids,<br>yet the stress and exhaustion don’t go away.",
+            "heading_fs": "h4"
+          }
+        },
+        "heading_textarea_dMYmpe": {
+          "type": "heading_textarea",
+          "settings": {
+            "heading": "Because true recovery happens <br>at <span class=\"italic-word\">a cellular level.<\/span>",
+            "heading_fs": "h4"
+          }
+        },
+        "text_FB3AXD": {
+          "type": "text",
+          "settings": {
+            "text": "<ul><li>Release deep-seated stress & tension—so your body can finally reset.<\/li><li>Ease aches & pains with soothing Infrared heat that heals from the inside out.<\/li><li>Recharge your energy naturally—no stimulants, no crashes, no side effects.<\/li><li>Sleep deeper, wake up energized, and feel ready to take on the day.<\/li><\/ul>"
+          }
+        },
+        "button_eVeRyU": {
+          "type": "button",
+          "settings": {
+            "btn_label": "LEARN HOW IT WORKS",
+            "btn_link": "shopify:\/\/pages\/learn-1",
+            "target": false,
+            "btn_size": "lg",
+            "btn_style": "solid",
+            "btn_fw": "bold",
+            "btn_icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "heading_textarea_eNaayU",
+        "heading_textarea_dMYmpe",
+        "text_FB3AXD",
+        "button_eVeRyU"
+      ],
+      "custom_css": [
+        "{margin-top: -80px; z-index: -1;}",
+        ".hdt-section-spacing {padding-top: 220px !important;}",
+        ".hdt-row-grid {margin-top: 50px;}",
+        "@media (max-width: 768px) {{margin-top: -105px; } .hdt-section-spacing {padding-top: 180px !important; }}",
+        "@media (min-width: 1150px) {.hdt-image-with_text * + .hdt-heading {margin-top: var(--spacing-4) !important; }}",
+        ".hdt-media.hdt-rounded {border-radius: 0 !important;}",
+        ".hdt-object-cover {object-fit: contain;}"
+      ],
+      "settings": {
+        "top_padding": false,
+        "top_heading": "",
+        "top_heading_fs": "h3",
+        "top_subheading": "",
+        "image": "shopify:\/\/shop_images\/biomat33.png",
+        "style_image": "1",
+        "image_effect": "lunc",
+        "color_scheme": "scheme-3",
+        "full_width": false,
+        "boxed_fullwidth": false,
+        "section_btmimg": "shopify:\/\/shop_images\/Group_1597879634_1_be2cca7a-fe1f-45ea-92a0-5ddf6ebf4010.png",
+        "sec_bgimg": "shopify:\/\/shop_images\/Group_1597879634_1_3206fe40-5319-4443-b72b-80edf759a846.png",
+        "sec_bgcolor": "rgba(0,0,0,0)",
+        "image_last": false,
+        "content_position": "center",
+        "alignment": "left",
+        "content_pl": 35,
+        "cs_stytle_grid": true,
+        "ul_check_icons": false,
+        "bgimg_cover_mbl": false,
+        "image_last_mb": false,
+        "content_position_mb": "center",
+        "alignment_mb": "left",
+        "padding_top": 100,
+        "padding_bottom": 0,
+        "padding_rate": 75
+      }
+    },
+    "image_with_textblocks_2_b447DL": {
+      "type": "image-with-textblocks-2",
+      "blocks": {
+        "info_block_a4DAfp": {
+          "type": "info_block",
+          "settings": {
+            "flex_top_img": false,
+            "icon": "shopify:\/\/shop_images\/Group_1000006022.svg",
+            "svg_line": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"190\" height=\"4\" viewbox=\"0 0 190 4\" fill=\"none\">\n<path d=\"M2 2L188 2.00002\" stroke=\"#724741\" stroke-width=\"3\" stroke-linecap=\"round\"><\/path>\n<\/svg>",
+            "svg_line_mbl": "",
+            "title": "INFRARED HEAT",
+            "description": "Eases pain and inflammation, increases circulation, and promotes deep regeneration at a cellular level.",
+            "posstion": true,
+            "left": "",
+            "right": "8",
+            "top": "9",
+            "bottom": ""
+          }
+        },
+        "info_block_FUAKtQ": {
+          "type": "info_block",
+          "settings": {
+            "flex_top_img": false,
+            "icon": "shopify:\/\/shop_images\/Group_1000006022_1.svg",
+            "svg_line": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"161\" height=\"173\" viewbox=\"0 0 161 173\" fill=\"none\">\n<path d=\"M2 171V2H159\" stroke=\"#724741\" stroke-width=\"3\" stroke-linecap=\"round\"><\/path>\n<\/svg>",
+            "svg_line_mbl": "",
+            "title": "NEGATIVE IONS",
+            "description": "Delivers nature's healing, neutralize pollutants and calming the nervous system.",
+            "posstion": true,
+            "left": "",
+            "right": "8",
+            "top": "",
+            "bottom": "0"
+          }
+        },
+        "info_block_gQrFfb": {
+          "type": "info_block",
+          "settings": {
+            "flex_top_img": true,
+            "icon": "shopify:\/\/shop_images\/Group_1000006023.svg",
+            "svg_line": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"178\" height=\"64\" viewbox=\"0 0 178 64\" fill=\"none\">\n<path d=\"M2 62V2H176\" stroke=\"#724741\" stroke-width=\"3\" stroke-linecap=\"round\"><\/path>\n<\/svg>",
+            "svg_line_mbl": "",
+            "title": "AMETHYST & TOURMALINE CRYSTALS",
+            "description": "Adding to your Infrared frequency and a Negative Ion boost, these crystals enhance your session and act as a natural conductor for optimal benefit!",
+            "posstion": false,
+            "left": "4",
+            "right": "",
+            "top": "",
+            "bottom": ""
+          }
+        },
+        "info_block_cYVQ66": {
+          "type": "info_block",
+          "settings": {
+            "flex_top_img": false,
+            "icon": "shopify:\/\/shop_images\/Frame_1000006366.svg",
+            "svg_line": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"214\" height=\"74\" viewbox=\"0 0 214 74\" fill=\"none\">\n<path d=\"M212 72V1.52856H2\" stroke=\"#724741\" stroke-width=\"3\" stroke-linecap=\"round\"><\/path>\n<\/svg>",
+            "svg_line_mbl": "",
+            "title": "EMF PROTECTION",
+            "description": "Guards against invisible EMF rays that disrupt our cells and well-being.",
+            "posstion": true,
+            "left": "4",
+            "right": "",
+            "top": "",
+            "bottom": "-7"
+          }
+        }
+      },
+      "block_order": [
+        "info_block_a4DAfp",
+        "info_block_FUAKtQ",
+        "info_block_gQrFfb",
+        "info_block_cYVQ66"
+      ],
+      "settings": {
+        "heading": "What's in your <span class=\"italic-word\">BioMat® ?<\/span>",
+        "heading_color": "#472353",
+        "content_title_color": "#472353",
+        "content_color": "#000000",
+        "center_image": "shopify:\/\/shop_images\/Group_1597879637.png",
+        "custom_bgdesign": false,
+        "padding_top": "50px",
+        "padding_bottom": "100px"
+      }
+    },
+    "image_with_textblocks_PVHVYd": {
+      "type": "image-with-textblocks",
+      "blocks": {
+        "info_block_DYhjNp": {
+          "type": "info_block",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/Frame_34.svg",
+            "title": "Releases Deep Stress & Tension",
+            "description": "\"I feel calmer, lighter, and more balanced after every session. It’s like my body finally exhaled.\"<br>\n<span>★★★★★  Sarah M.<\/span>"
+          }
+        },
+        "info_block_fG8FNa": {
+          "type": "info_block",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/Frame_35.svg",
+            "title": "Soothes Aches & Pains from the Inside Out",
+            "description": "\"The infrared heat melts away my back pain in minutes. I haven’t felt this good in years!\"<br>\n<span>★★★★★  James T.<\/span>"
+          }
+        },
+        "info_block_TDnUiU": {
+          "type": "info_block",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/Frame_37.svg",
+            "title": "Restores Natural Energy & Deep Sleep",
+            "description": "\"For the first time in ages, I wake up feeling truly rested. No more tossing and turning!\"<br>\n<span>★★★★★  Nicole F.<\/span>"
+          }
+        },
+        "info_block_YiJaRV": {
+          "type": "info_block",
+          "settings": {
+            "icon": "shopify:\/\/shop_images\/Frame_36.svg",
+            "title": "100% Drug-Free & Science-Backed",
+            "description": "\"I love that it’s all-natural, no meds, no side effects—just pure relief.\"<br>\n<span>★★★★★  Mark L.<\/span>"
+          }
+        }
+      },
+      "block_order": [
+        "info_block_DYhjNp",
+        "info_block_fG8FNa",
+        "info_block_TDnUiU",
+        "info_block_YiJaRV"
+      ],
+      "custom_css": [
+        ".second-div .info-block:first-child {padding-left: 3px !important;}"
+      ],
+      "settings": {
+        "section_topimg": "shopify:\/\/shop_images\/Group_1597879636_2_7d4c1848-ce75-4cdf-8114-4d5f1c97c235.png",
+        "section_btmimg": "shopify:\/\/shop_images\/Group_1597879636_2_253b3205-c3bf-4de2-8be0-bfb9bcfe785c.png",
+        "background_image": "shopify:\/\/shop_images\/bimoat.jpg",
+        "heading": "How You Can <span class=\"italic-word\">Benefit<\/span> From BioMat®",
+        "heading_color": "#ffffff",
+        "content_color": "#ffffff",
+        "center_image": "shopify:\/\/shop_images\/cen-img.png",
+        "custom_bgdesign": true,
+        "padding_top": "100px",
+        "padding_bottom": "100px"
+      }
+    },
+    "icon_box_7zc9mj": {
+      "type": "icon-box",
+      "blocks": {
+        "item_KUQeHw": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "none",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/shopping-cart_24dbdcb4-7b52-4ceb-9dc7-3585fe41dde5.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>Feel the Difference <br\/>Try Risk Free<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_GJLaNc": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "box",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/shield-check.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>30-Day Money-Back <br\/>Guarantee<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_X9hYcP": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "box",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/calendar-sync.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>Never pay full <br\/>price again<\/p>",
+            "adding_border": false
+          }
+        },
+        "item_BQfih7": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "payment",
+            "custom_svg": "",
+            "image": "shopify:\/\/shop_images\/badge-check.png",
+            "icon_width": 60,
+            "icon_width_mb": 40,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "",
+            "content": "<p>Trusted by Millions for <br\/>Over 25 Years<\/p>",
+            "adding_border": false
+          }
+        }
+      },
+      "block_order": [
+        "item_KUQeHw",
+        "item_GJLaNc",
+        "item_X9hYcP",
+        "item_BQfih7"
+      ],
+      "custom_css": [
+        "@media (min-width: 768px) {.hdt-icon-box__icon-image img {object-fit: contain; }}"
+      ],
+      "settings": {
+        "background-color": "",
+        "background-color_full": "",
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_heading2": "",
+        "heading_size2": "h4",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "sec_subheading2": "",
+        "subheading_size2": "lg",
+        "heading_reverse": false,
+        "heading_gap": 29,
+        "sec_heading_spacing": 30,
+        "sec_subheading_btm": "",
+        "sec_subheading_btm2": "",
+        "subheading_size_btm": "lg",
+        "h_btm_btn_text": "",
+        "h_btm_btn_link": "",
+        "h_btm_btn_bgcolor_1st": "#000000",
+        "h_btm_btn_txtcolor_1st": "#ffffff",
+        "h_btm_btn_text2": "",
+        "h_btm_btn_link2": "",
+        "btm_btn_text": "SHOP NOW",
+        "btm_btn_link": "shopify:\/\/collections\/all",
+        "btm_btn_bgcolor": "#492654",
+        "btm_btn_txtcolor": "#ffffff",
+        "icon_pos_center": true,
+        "icon_pos_center_mb": true,
+        "icon_circle": false,
+        "space_icon_heading": "small",
+        "size_heading": "small",
+        "heading_uppercase": false,
+        "space_heading_content": "small",
+        "col_dk": "5",
+        "col_tb": "2",
+        "col_mb": "2",
+        "carousel_mobile": true,
+        "border_style": "2",
+        "fullwidth": true,
+        "boxed_fullwidth": true,
+        "color_scheme": "scheme-cbfc5c45-f4bd-461f-a469-3c77187885f3",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "padding_rate": 75
+      }
+    },
+    "custom_textbox_step_TjjhHA": {
+      "type": "custom-textbox-step",
+      "blocks": {
+        "heading_RdzMtf": {
+          "type": "heading",
+          "settings": {
+            "heading": "Activate Your <span class=\"italic-word\">Highest Potential<\/span><br> with BioMat® Today",
+            "heading_fs": "h4"
+          }
+        },
+        "sub_heading_7VPpmx": {
+          "type": "sub_heading",
+          "settings": {
+            "sub_heading": "We have the solution that can help you take control of your health and well-being in a natural and affordable way. With BioMat®, you'll experience the benefit of activating your body’s own healing wisdom.",
+            "sub_fs": "lg"
+          }
+        },
+        "button_ixWztW": {
+          "type": "button",
+          "settings": {
+            "btn_label": "EXPERIENCE THE BENEFITS",
+            "btn_link": "shopify:\/\/collections\/all",
+            "target": false,
+            "btn_size": "lg",
+            "btn_style": "solid",
+            "btn_fw": "bold",
+            "btn_icon": "none"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RdzMtf",
+        "sub_heading_7VPpmx",
+        "button_ixWztW"
+      ],
+      "custom_css": [
+        "h4 {display: none !important;}"
+      ],
+      "settings": {
+        "section_topimg": "shopify:\/\/shop_images\/Group_2147225273_1d4a2a40-f5b5-418d-80c3-e9f8216ecafe.png",
+        "section_btmimg": "shopify:\/\/shop_images\/Group_2147225273_54b16243-b95d-4c76-8d94-f46225417df4.png",
+        "sec_bgimg": "shopify:\/\/shop_images\/Group_2147225273_6a8ebc23-2cec-4df7-9799-1d572f294acb.png",
+        "sec_bgcolor": "",
+        "cont_bgimage": true,
+        "step1_title": "Lay Back & Relax",
+        "step1_description": "Feel the soothing warmth as the Infrared technology begins working instantly beneath the surface.",
+        "step2_title": "Target Pain at the Source",
+        "step2_description": "Infrared Frequency penetrates deep to relieve pain, reduce inflammation, and loosen tight muscles.",
+        "step3_title": "Feel the Difference All Day",
+        "step3_description": "Move through your day with less tension, more energy, and a calm, grounded body—no effort required.",
+        "circle_textbox_txtcolor": "#ffffff",
+        "circle_textbox_color": "",
+        "image_last": true,
+        "content_position": "center",
+        "alignment": "left",
+        "content_pl": 0,
+        "image_last_mb": false,
+        "content_position_mb": "center",
+        "alignment_mb": "center",
+        "section_fullwidth": false,
+        "color_scheme": "scheme-3",
+        "padding_top": 52,
+        "padding_bottom": 52,
+        "padding_rate": 75
+      }
+    },
+    "custom_faq_b7WB7j": {
+      "type": "custom-faq",
+      "blocks": {
+        "faq_weXdkW": {
+          "type": "faq",
+          "settings": {
+            "question": "What makes the BioMat® different from other therapies?",
+            "answer": "The BioMat is an FDA 510(K)\n registered Class II Medical Device designed to deliver far more than surface-level relief. While most other devices provide only topical warmth or stimulation, the BioMat uses <b>Far infrared heat, Negative Ions, and Amethyst & Tourmaline crystals<\/b> to penetrate <b>6–8 cm into the body<\/b>, targeting muscles, joints, and tissues at a deep cellular level. This combination supports circulation, reduces inflammation, eases pain, and activates the body’s natural healing response—offering results that go well beyond what standard heat or vibration products can achieve."
+          }
+        },
+        "faq_8mPpwW": {
+          "type": "faq",
+          "settings": {
+            "question": "Is it safe?",
+            "answer": "Our credibility is not based on our word.  It is based on decades of research, and 3rd Party testing that resulted in achieving an FDA 510(K) as a Class II Medical Device.  100% Safe - No EMF's - no harmful radiation - just pure, natural healing energy."
+          }
+        },
+        "faq_XrkXew": {
+          "type": "faq",
+          "settings": {
+            "question": "How soon will I feel results?",
+            "answer": "Many people feel relief in just one session. Deeper benefits build over time as your body fully recharges."
+          }
+        },
+        "faq_yDXMrD": {
+          "type": "faq",
+          "settings": {
+            "question": "What if I don’t love it?",
+            "answer": "No worries! Try it for 30 days, risk-free. If it’s not for you, return it."
+          }
+        }
+      },
+      "block_order": [
+        "faq_weXdkW",
+        "faq_8mPpwW",
+        "faq_XrkXew",
+        "faq_yDXMrD"
+      ],
+      "settings": {
+        "background": "#fff6db",
+        "textcolor": "#472353",
+        "faqbackground": "",
+        "textfaqbackground": "#472353",
+        "title": "Frequently Asked <span class=\"italic-word\">Questions<\/span>",
+        "margin-bottom": 15,
+        "bottom_btn_txt": "",
+        "bottom_btn_link": "",
+        "custom-width": false,
+        "container-width": true,
+        "open_collap": false
+      }
+    },
+    "rich_text_YnfBpw": {
+      "type": "rich-text",
+      "disabled": true,
+      "settings": {
+        "bg_image": "shopify:\/\/shop_images\/ew.png",
+        "logo": "shopify:\/\/shop_images\/image_427.png",
+        "heading": "A love it, or send it back 30 day  money back guarantee.",
+        "text": "Experience the transformative power of the BioMat® for yourself and elevate your health to new heights. Take advantage of our trial with a 30 day money back guarantee, giving you the confidence to explore the benefits of this cutting-edge technology without any risk."
+      }
+    },
+    "slideshow_Yn9HLk": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_label_CbpDzC": {
+          "type": "slide_label",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/ew.png",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615",
+            "sub_heading": "A love it, or send it back 30 day  <br>money back guarantee.",
+            "imagetext": "shopify:\/\/shop_images\/image_427.png",
+            "sub_heading_fs": "h4",
+            "sub_heading_fw": "medium",
+            "sub_heading_bg": false,
+            "heading": "Experience the transformative power of the BioMat® for yourself and elevate your health to new heights. Take advantage of our trial with a 30 day money back guarantee, giving you the confidence to explore the benefits of this cutting-edge technology without any risk.",
+            "heading_fs": "h6",
+            "heading_fw": "medium",
+            "col_description": "",
+            "re_name": "",
+            "re_text": "",
+            "btn_label": "",
+            "btn_link": "",
+            "target": false,
+            "btn_size": "base",
+            "btn_style": "solid",
+            "btn_fw": "normal",
+            "btn_icon": "1",
+            "btn2_label": "",
+            "btn2_link": "",
+            "target2": false,
+            "btn2_size": "base",
+            "btn2_style": "solid",
+            "btn2_fw": "normal",
+            "btn2_icon": "1",
+            "btn3_label": "Shop now",
+            "btn3_link": "",
+            "target3": true,
+            "btn3_size": "base",
+            "btn3_style": "solid",
+            "btn3_fw": "normal",
+            "btn3_icon": "1",
+            "bottom-des-text": "",
+            "content_bg": false,
+            "content_position": "center",
+            "alignment": "center",
+            "hide_subtext_mb": false,
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "title_1": "",
+            "link_1": "",
+            "title_2": "",
+            "link_2": "",
+            "title_3": "",
+            "link_3": "",
+            "title_4": "",
+            "link_4": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_label_CbpDzC"
+      ],
+      "custom_css": [
+        "@media (min-width: 769px) {.hdt-slide_subheading {letter-spacing: -3.36px; }}",
+        ".hdt-slide_heading {font-family: Boston;}"
+      ],
+      "settings": {
+        "full_width": true,
+        "item_round": "rounded",
+        "image_height": "adapt_image",
+        "fixed_height": 860,
+        "image_height_mb": "fixed",
+        "fixed_height_mb": 520,
+        "color_scheme": "scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615",
+        "loop": false,
+        "auto_play": 0,
+        "pause_hover": false,
+        "navUI": false,
+        "dotUI": false,
+        "dot_style": "default",
+        "dot_direction": "horizontal",
+        "dot_align": "center",
+        "dot_space": 40,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 75
+      }
+    },
+    "testimonials_section_yxQ6eW": {
+      "type": "testimonials-section",
+      "blocks": {
+        "video_block_BKhCMX": {
+          "type": "video_block",
+          "settings": {
+            "video": "shopify:\/\/files\/videos\/vd1.mp4",
+            "video1": "shopify:\/\/files\/videos\/vd2.mp4",
+            "video2": "shopify:\/\/files\/videos\/vd3.mp4",
+            "video3": "shopify:\/\/files\/videos\/vd4 (1).mp4",
+            "video4": "shopify:\/\/files\/videos\/vd4 (2).mp4",
+            "video5": "shopify:\/\/files\/videos\/vd5.mp4",
+            "video6": "shopify:\/\/files\/videos\/vd1.mp4",
+            "video7": "shopify:\/\/files\/videos\/vd2.mp4",
+            "video8": "shopify:\/\/files\/videos\/vd3.mp4",
+            "video9": "shopify:\/\/files\/videos\/vd4 (2).mp4",
+            "slider_view": 5,
+            "slider_view_mobile": 1.5,
+            "slider_gap": 10,
+            "slider_gap_mobile": 10,
+            "slider_rotate": 0,
+            "card_padding_vertical": 20,
+            "card_padding_vertical_mobile": 20,
+            "card_padding_horizontal": 20,
+            "card_padding_horizontal_mobile": 20,
+            "card_radius": 16,
+            "card_border_thickness": 0,
+            "card_shadow": false,
+            "card_ratio": "portrait",
+            "card_ratio_mobile": "portrait",
+            "card_overlay": 0.2,
+            "title_custom": false,
+            "title_font": "josefin_sans_n4",
+            "title_size": 16,
+            "title_size_mobile": 16,
+            "title_height": 100,
+            "stars_size": 16,
+            "stars_size_mobile": 16,
+            "stars_mt": 16,
+            "stars_mt_mobile": 16,
+            "hide_stars": false,
+            "use_action": true,
+            "action_size": 40,
+            "action_size_mobile": 40,
+            "action_icon_size": 24,
+            "action_icon_size_mobile": 24,
+            "action_border_thickness": 0,
+            "use_sound": true,
+            "sound_size": 40,
+            "sound_size_mobile": 40,
+            "sound_icon_size": 24,
+            "sound_icon_size_mobile": 24,
+            "sound_border_thickness": 0,
+            "arrow_size": 48,
+            "arrow_size_mobile": 48,
+            "arrow_icon_size": 8,
+            "arrow_icon_size_mobile": 8,
+            "arrow_border_thickness": 0,
+            "arrow_radius": 100,
+            "arrow_hover_effect": "color",
+            "arrow_show_desktop": true,
+            "arrow_show_mobile": false,
+            "card_border_color": "#000000",
+            "card_shadow_color": "#000000",
+            "card_overlay_color": "#000000",
+            "title_color": "#ffffff",
+            "stars_color": "#ffffff",
+            "action_color": "#ffffff",
+            "action_hover_color": "#ffffff",
+            "action_bg_color": "#ffffff",
+            "action_bg_hover_color": "#ffffff",
+            "action_border_color": "#ffffff",
+            "action_border_hover_color": "#ffffff",
+            "sound_icon_color": "#ffffff",
+            "sound_icon_hover_color": "#ffffff",
+            "sound_bg_color": "#ffffff",
+            "sound_bg_hover_color": "#ffffff",
+            "sound_border_color": "#ffffff",
+            "sound_border_hover_color": "#ffffff",
+            "arrow_color": "#ffffff",
+            "arrow_hover_color": "#434343",
+            "arrow_bg_color": "#434343",
+            "arrow_bg_hover_color": "#ffffff",
+            "arrow_border_color": "#000000",
+            "arrow_border_hover_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": "",
+            "border_color": "#000000",
+            "margin_top": 0,
+            "margin_bottom": 0,
+            "padding_top": 36,
+            "padding_bottom": 36,
+            "padding_horizontal": 0,
+            "padding_horizontal_mobile": 0,
+            "full_width": false,
+            "content_width": 120,
+            "border_thickness": 0,
+            "lazy": true
+          }
+        },
+        "testimonial_block_zLCpJa": {
+          "type": "testimonial_block",
+          "settings": {
+            "customclass": "",
+            "testimonial_width": "50",
+            "imageicon": "shopify:\/\/shop_images\/gempages_500798890782491421-ce18.png",
+            "hide_video": false,
+            "customer_name": "Ben Greenfield",
+            "customer_namedate": "",
+            "testimonial_text": "Love my Pro and my kids Mini. BioMat®\nI use mine everyday! When you lay on it for as little as 10 minutes each day (or sleep on it the entire night, if you’d like) the BioMat® unique infrared technology penetrates at the cellular level, rapidly speeding the repair and regeneration.",
+            "customer_name-pp": "",
+            "testimonial_date": "",
+            "customer_name1": "",
+            "customer_namedate1": "",
+            "testimonial_text1": "",
+            "customer_name-pp1": "",
+            "testimonial_date1": ""
+          }
+        },
+        "testimonial_block_9phfUy": {
+          "type": "testimonial_block",
+          "settings": {
+            "customclass": "",
+            "testimonial_width": "50",
+            "imageicon": "shopify:\/\/shop_images\/gempages_500798890782491421-4f79.png",
+            "hide_video": false,
+            "customer_name": "Jennifer B.",
+            "customer_namedate": "",
+            "testimonial_text": "Love my new mini mat.\nThe BioMat® has been a game-changer for me! I suffer from chronic inflammation, and using this mat daily has made a noticeable difference. I wake up feeling more refreshed and energized, and my aches and pains have significantly diminished.",
+            "customer_name-pp": "",
+            "testimonial_date": "",
+            "customer_name1": "",
+            "customer_namedate1": "",
+            "testimonial_text1": "",
+            "customer_name-pp1": "",
+            "testimonial_date1": ""
+          }
+        },
+        "tes_image_block_wcmX7H": {
+          "type": "tes_image_block",
+          "settings": {
+            "image_bk1": "shopify:\/\/shop_images\/5011.png",
+            "image_bk2": "shopify:\/\/shop_images\/501.png",
+            "image_bk3": "shopify:\/\/shop_images\/502.png"
+          }
+        },
+        "testimonial_block_GpddNa": {
+          "type": "testimonial_block",
+          "settings": {
+            "customclass": "",
+            "testimonial_width": "100",
+            "imageicon": "shopify:\/\/shop_images\/gempages_500798890782491421-968e.png",
+            "hide_video": false,
+            "customer_name": "Dr. Veronique Desaulniers",
+            "customer_namedate": "",
+            "testimonial_text": "Hyperthermia is such an important aspect for improving one’s health and maintaining vibrant health. I love the positive effects my BioMat® has on my body – the deep sweats and deep relaxation of my muscles. It has such a calming effect on my body. If you are looking for a therapeutic, easy-to-use treatment for your home or healing practice, BioMat® is it!",
+            "customer_name-pp": "",
+            "testimonial_date": "",
+            "customer_name1": "",
+            "customer_namedate1": "Date.",
+            "testimonial_text1": "I am SO impressed with your product...",
+            "customer_name-pp1": "",
+            "testimonial_date1": "Sep 25, 2023"
+          }
+        },
+        "testimonial_block_HWNwB4": {
+          "type": "testimonial_block",
+          "settings": {
+            "customclass": "newclass",
+            "videoblock1": "shopify:\/\/files\/videos\/BioMat ION levels.mp4",
+            "testimonial_width": "100",
+            "imageicon": "shopify:\/\/shop_images\/gempages_500798890782491421-8264.png",
+            "hide_video": false,
+            "customer_name": "Kevin F.",
+            "customer_namedate": "",
+            "testimonial_text": "Love it so much!\nI am amazed by the healing power of the BioMat®. I use it for my clients and so far I have only received positive feedback. Definitely a great way to reduce chronic pain &amp; inflammation.",
+            "customer_name-pp": "",
+            "testimonial_date": "",
+            "customer_name1": "Sophia Ashley",
+            "imageicon1": "shopify:\/\/shop_images\/gempages_500798890782491421-b3ca.png",
+            "customer_namedate1": "",
+            "testimonial_text1": "It's the BEST!. My BioMat® have been a huge game changer in optimizing my health. I happen to own 3 BioMat®, a Pro, a Mini and a BioBelt.&nbsp; I personally have Lyme disease, Mold illness and Sibo.&nbsp; My BioMat® Pro makes it possible for me to get increased circulation and&nbsp; inflammation to the point I have ZERO joint pain.",
+            "customer_name-pp1": "",
+            "testimonial_date1": ""
+          }
+        },
+        "testimonial_block_xUVjRb": {
+          "type": "testimonial_block",
+          "settings": {
+            "customclass": "",
+            "testimonial_width": "100",
+            "imageicon": "shopify:\/\/shop_images\/Ellipse_20_5.svg",
+            "hide_video": false,
+            "customer_name": "Nyamm",
+            "customer_namedate": "",
+            "testimonial_text": "After 2 months, I’m sleeping through the night and my joint pain is nearly gone.",
+            "customer_name-pp": "",
+            "testimonial_date": "",
+            "customer_name1": "",
+            "customer_namedate1": "",
+            "testimonial_text1": "I am SO impressed with your product...",
+            "customer_name-pp1": "",
+            "testimonial_date1": "Sep 25, 2023"
+          }
+        }
+      },
+      "block_order": [
+        "video_block_BKhCMX",
+        "testimonial_block_zLCpJa",
+        "testimonial_block_9phfUy",
+        "tes_image_block_wcmX7H",
+        "testimonial_block_GpddNa",
+        "testimonial_block_HWNwB4",
+        "testimonial_block_xUVjRb"
+      ],
+      "custom_css": [
+        "{margin: -2px 0;}"
+      ],
+      "settings": {
+        "heading_text": "Hear From <span class=\"italic-word\">Them<\/span>",
+        "subheading_text": "500,000+ Happy Customers",
+        "button_text": "SHOP NOW",
+        "button_url": "shopify:\/\/collections\/all",
+        "sec_background_color": "linear-gradient(180deg, rgba(70, 35, 84, 1) 5%, rgba(250, 245, 231, 1) 19%, rgba(254, 246, 219, 1) 87%)",
+        "pp-design": false,
+        "for_3blocks": false,
+        "text_block_bg": false
+      }
+    },
+    "25d95633-b21f-43fa-90ad-eef09163772b": {
+      "type": "marquee",
+      "blocks": {
+        "template--20958100226352__25d95633-b21f-43fa-90ad-eef09163772b-item-1": {
+          "type": "item",
+          "settings": {
+            "text": "<p>Spring Clearance Event: Save Up to 70%<\/p>",
+            "icon_svg": "flash",
+            "custom_svg": "",
+            "icon_width": 18,
+            "icon_width_mb": 14
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__25d95633-b21f-43fa-90ad-eef09163772b-item-1"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "space_item": 48,
+        "speed": 0.3,
+        "direction": "rtl",
+        "marquee_pause_when_hover": true,
+        "text_fs": "h5",
+        "text_fw": "normal",
+        "text_uppercase": false,
+        "adding_border": true,
+        "icon_position_between": false,
+        "color_scheme": "scheme-4f7d5921-8567-40ac-8211-ef87792674d6",
+        "padding_top": 31,
+        "padding_bottom": 31,
+        "padding_rate": 75
+      }
+    },
+    "282a0160-505d-43ff-b601-043a5a327bc2": {
+      "type": "collections-list",
+      "blocks": {
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-1": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "frontpage",
+            "title": "Clothing",
+            "collection_link": ""
+          }
+        },
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-2": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "fashion-accessories",
+            "title": "Sunglasses",
+            "collection_link": ""
+          }
+        },
+        "4fb04760-f15f-40fb-9566-65e01d74325b": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "handbag",
+            "title": "Bags",
+            "collection_link": ""
+          }
+        },
+        "64391ffc-c043-4f35-a51e-da90b7143a42": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "mens-fashion",
+            "title": "Fashion",
+            "collection_link": ""
+          }
+        },
+        "72a99e49-16d6-4138-83a1-4f452229667b": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "fashion-accessories",
+            "title": "Accessories",
+            "collection_link": ""
+          }
+        },
+        "666bec38-cee5-4282-94d2-8eadd2c4dbd0": {
+          "type": "view_all",
+          "settings": {
+            "title": "Discovery <br>all new items",
+            "item_link": "shopify:\/\/collections"
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-1",
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-2",
+        "4fb04760-f15f-40fb-9566-65e01d74325b",
+        "64391ffc-c043-4f35-a51e-da90b7143a42",
+        "72a99e49-16d6-4138-83a1-4f452229667b",
+        "666bec38-cee5-4282-94d2-8eadd2c4dbd0"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hdt-sec-heading {font-weight: 700;}"
+      ],
+      "settings": {
+        "heading_align": "hdt-align-center",
+        "sec_heading": "SHOP BY CATEGORIES",
+        "heading_tag": "h3",
+        "heading_size": "text-lg",
+        "sec_subheading": "",
+        "subheading_size": "hdt-text-base",
+        "heading_reverse": false,
+        "btn_heading_collection": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 33,
+        "collection_list": [],
+        "collection_des": "1",
+        "content_size": "xl",
+        "content_weight": "medium",
+        "text_transform": false,
+        "content_position": "end-start",
+        "content_padding": 30,
+        "image_ratio": "asos",
+        "image_size": true,
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "2",
+        "space_items": "x",
+        "half_item": false,
+        "navUI": true,
+        "nav_des": "outline",
+        "nav_pos": "ontop_left",
+        "dotUI": false,
+        "dots_pos": "ontop",
+        "section_fullwidth": true,
+        "boxed_fullwidth": true,
+        "boxed_content": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 56,
+        "padding_bottom": 100,
+        "padding_rate": 60
+      }
+    },
+    "d81e394c-3467-4709-a303-1d274f42da41": {
+      "type": "featured-collection-grid",
+      "disabled": true,
+      "custom_css": [
+        ".hdt-collection-products {--spacing-y: 30px;}",
+        ".hdt-view-all-btn {letter-spacing: 0.1px;}",
+        "@media (min-width: 768px) {.hdt-collection-products {--spacing-y: 50px; }}",
+        "@media (min-width: 1150px) {.hdt-collection-products {--spacing-y: 80px; }}"
+      ],
+      "settings": {
+        "sec_bgcolor": "",
+        "heading_align": "center",
+        "sec_heading": "Best Seller",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_subheading": "<p>Shop the Latest Styles: Stay ahead of the curve with our newest arrivals<\/p>",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 63,
+        "collection": "frontpage",
+        "product_list": [],
+        "product_des": "1",
+        "image_ratio": "custom-pr",
+        "image_size": true,
+        "show_vendor": false,
+        "show_pro_des": false,
+        "hide_pricee": false,
+        "pr_border": "none",
+        "cs_btn_design": false,
+        "products_count": 8,
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "pagination_type": "load_more",
+        "paginate_pos": "center",
+        "dis_pagination": 80,
+        "btn_label": "Load more",
+        "btn_style": "outline",
+        "btn_fw": "semibold",
+        "section_fullwidth": false,
+        "boxed_fullwidth": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 76,
+        "padding_rate": 50
+      }
+    },
+    "5a75954e-0672-460a-9a96-1f07a182b8d7": {
+      "type": "lookbook-carousel",
+      "blocks": {
+        "6edb3aab-1d14-4f47-9430-cade7305ef94": {
+          "type": "lookbook_item",
+          "settings": {
+            "product": "wild-one-triangle-tug",
+            "pos_top": 63,
+            "pos_left": 45,
+            "product1": "ribbed-tank-top",
+            "pos_top1": 90,
+            "pos_left1": 62,
+            "product2": "",
+            "pos_top2": 50,
+            "pos_left2": 50,
+            "product3": "",
+            "pos_top3": 50,
+            "pos_left3": 50
+          }
+        },
+        "5126238c-4a21-46ad-b07e-17524e535f60": {
+          "type": "lookbook_item",
+          "settings": {
+            "product": "stillkissen-rosa",
+            "pos_top": 20,
+            "pos_left": 58,
+            "product1": "",
+            "pos_top1": 50,
+            "pos_left1": 50,
+            "product2": "",
+            "pos_top2": 50,
+            "pos_left2": 50,
+            "product3": "",
+            "pos_top3": 50,
+            "pos_left3": 50
+          }
+        }
+      },
+      "block_order": [
+        "6edb3aab-1d14-4f47-9430-cade7305ef94",
+        "5126238c-4a21-46ad-b07e-17524e535f60"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h4",
+        "heading_size": "h4",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 30,
+        "image_ratio": "adapt_image",
+        "item_show": "2",
+        "color_scheme": "scheme-2",
+        "placement": "top",
+        "navigate_style": "normal",
+        "navUI": true,
+        "dotUI": false,
+        "padding_top": 40,
+        "padding_bottom": 100,
+        "padding_rate": 75
+      }
+    },
+    "282a0160-505d-43ff-b601-043a5a327bc1": {
+      "type": "collections-list",
+      "blocks": {
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-1": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "fashion-accessories",
+            "title": "Accessories Galore",
+            "collection_link": ""
+          }
+        },
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-2": {
+          "type": "collection_item",
+          "settings": {
+            "collection": "womens-fashion",
+            "title": "Statement Pieces",
+            "collection_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-1",
+        "template--20958100226352__282a0160-505d-43ff-b601-043a5a327bc1-collection_item-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_align": "hdt-align-center",
+        "sec_heading": "",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_subheading": "",
+        "subheading_size": "hdt-text-base",
+        "heading_reverse": false,
+        "btn_heading_collection": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 30,
+        "collection_list": [],
+        "collection_des": "8",
+        "content_size": "10xl",
+        "content_weight": "normal",
+        "text_transform": false,
+        "content_position": "end-center",
+        "content_padding": 30,
+        "image_ratio": "adapt_image",
+        "image_size": true,
+        "col_dk": "2",
+        "col_tb": "2",
+        "col_mb": "1",
+        "space_items": "x",
+        "half_item": false,
+        "navUI": false,
+        "nav_des": "default",
+        "nav_pos": "middle_out",
+        "dotUI": true,
+        "dots_pos": "default",
+        "section_fullwidth": true,
+        "boxed_fullwidth": true,
+        "boxed_content": false,
+        "color_scheme": "",
+        "padding_top": 10,
+        "padding_bottom": 80,
+        "padding_rate": 75
+      }
+    },
+    "622f5d6a-09b6-4b2d-ad46-6ded3943164b": {
+      "type": "testimonials",
+      "blocks": {
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-1": {
+          "type": "quote",
+          "settings": {
+            "heading": "Best Online Fashion Site",
+            "content": "<p>“I always find something stylish and affordable on this web fashion site”<\/p>",
+            "author": "Robert smith",
+            "pos": "Customer from USA",
+            "enable_verify": false,
+            "product": "jersey-thong-body",
+            "rating": 5
+          }
+        },
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-3": {
+          "type": "quote",
+          "settings": {
+            "heading": "Great Selection and Quality",
+            "content": "<p>\"I love the variety of styles and the high-quality clothing on this web fashion site.\"<\/p>",
+            "author": "Allen Lyn",
+            "pos": "Customer from Fance",
+            "enable_verify": false,
+            "product": "cotton-jersey-top",
+            "rating": 5
+          }
+        },
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-2": {
+          "type": "quote",
+          "settings": {
+            "heading": "Best Customer Service",
+            "content": "<p>\"I finally found a web fashion site with stylish and flattering options in my size.\"<\/p>",
+            "author": "Peter Rope",
+            "pos": "Customer from USA",
+            "enable_verify": false,
+            "product": "ribbed-modal-t-shirt",
+            "rating": 5
+          }
+        },
+        "4ea4d3a7-2225-4775-ab9a-7b1fbc65a543": {
+          "type": "quote",
+          "settings": {
+            "heading": "Great Selection and Quality",
+            "content": "<p>\"I love the variety of styles and the high-quality clothing on this web fashion site.\"<\/p>",
+            "author": "Hellen Ase",
+            "pos": "Customer from Japan",
+            "enable_verify": false,
+            "product": "ribbed-tank-top",
+            "rating": 5
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-1",
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-3",
+        "template--20958100226352__622f5d6a-09b6-4b2d-ad46-6ded3943164b-quote-2",
+        "4ea4d3a7-2225-4775-ab9a-7b1fbc65a543"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h4",
+        "heading_size": "h4",
+        "sec_subheading": "",
+        "subheading_size": "hdt-text-lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 30,
+        "image_ratio": "adapt_image",
+        "content_align": "start",
+        "testimonial_des": "1",
+        "col_dk": "3",
+        "col_tb": "2",
+        "col_mb": "1",
+        "navUI": true,
+        "nav_pos": "middle_out",
+        "nav_des": "outline",
+        "dotUI": false,
+        "dis_dot": 30,
+        "color_scheme": "scheme-2",
+        "pr_rating": "#ff7b54",
+        "section_fullwidth": false,
+        "padding_top": 0,
+        "padding_bottom": 76,
+        "padding_rate": 75
+      }
+    },
+    "51599d10-cb42-475f-a7c1-94de5836c125": {
+      "type": "brands",
+      "blocks": {
+        "8496afbb-ac5f-45e9-9a97-3a029a021740": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        },
+        "a629936d-b7a2-4878-97d9-260ca38ef6c7": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        },
+        "882363d3-17d8-4284-b6a9-bdbf19bb4bcc": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        },
+        "49988bf6-4a94-45cb-b991-dd419c0665e2": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        },
+        "770d8d89-30f6-4f19-a7da-371a94b98424": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        },
+        "e18b07b0-c9d7-4870-abdf-1be828cf94a7": {
+          "type": "brand_item",
+          "settings": {
+            "url": ""
+          }
+        }
+      },
+      "block_order": [
+        "8496afbb-ac5f-45e9-9a97-3a029a021740",
+        "a629936d-b7a2-4878-97d9-260ca38ef6c7",
+        "882363d3-17d8-4284-b6a9-bdbf19bb4bcc",
+        "49988bf6-4a94-45cb-b991-dd419c0665e2",
+        "770d8d89-30f6-4f19-a7da-371a94b98424",
+        "e18b07b0-c9d7-4870-abdf-1be828cf94a7"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "background-color_full": "",
+        "background-color_grad": "",
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 30,
+        "color_scheme": "",
+        "border_item": true,
+        "url_target": "_self",
+        "navUI": false,
+        "nav_des": "default",
+        "nav_pos": "middle_in",
+        "dotUI": false,
+        "col_dk": "6",
+        "animated": "none",
+        "col_tb": "3",
+        "col_mb": "2",
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_rate": 75
+      }
+    },
+    "2114b9b3-c579-4b90-90d4-7c53d71f6449": {
+      "type": "image-gallery",
+      "blocks": {
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-1": {
+          "type": "gallery_item",
+          "settings": {
+            "item_link": "",
+            "product_item": "tula-explore-babytrage"
+          }
+        },
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-4": {
+          "type": "gallery_item",
+          "settings": {
+            "item_link": "",
+            "product_item": "shopper"
+          }
+        },
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-3": {
+          "type": "gallery_item",
+          "settings": {
+            "item_link": "",
+            "product_item": "cotton-twill-cap"
+          }
+        },
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-5": {
+          "type": "gallery_item",
+          "settings": {
+            "item_link": "",
+            "product_item": "campo-chromefree-leather"
+          }
+        },
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-2": {
+          "type": "gallery_item",
+          "settings": {
+            "item_link": "",
+            "product_item": "campo-chromefree-leather"
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-1",
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-4",
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-3",
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-5",
+        "template--20958100226352__2114b9b3-c579-4b90-90d4-7c53d71f6449-gallery_item-2"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading_align": "center",
+        "sec_heading": "Shop Gram",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_subheading": "<p>Inspire and let yourself be inspired, from one unique fashion to another.<\/p>",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 60,
+        "image_ratio": "square",
+        "image_size": true,
+        "image_action": "go_link",
+        "col_dk": "5",
+        "col_tb": "3",
+        "col_mb": "2",
+        "spacing_items": 7,
+        "navUI": false,
+        "nav_des": "default",
+        "dotUI": true,
+        "dots_pos": "outline",
+        "section_fullwidth": false,
+        "boxed_fullwidth": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_rate": 75
+      }
+    },
+    "cef9818d-d174-4a85-935f-31cd9035f495": {
+      "type": "icon-box",
+      "blocks": {
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-1": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "box",
+            "custom_svg": "",
+            "icon_width": 30,
+            "icon_width_mb": 30,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "Free Shipping",
+            "content": "<p>You will love at great low prices<\/p>",
+            "adding_border": false
+          }
+        },
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-2": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "payment",
+            "custom_svg": "",
+            "icon_width": 30,
+            "icon_width_mb": 30,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "Flexible Payment",
+            "content": "<p>Pay with Multiple Credit Cards<\/p>",
+            "adding_border": false
+          }
+        },
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-3": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "return",
+            "custom_svg": "",
+            "icon_width": 30,
+            "icon_width_mb": 30,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "14 Day Returns",
+            "content": "<p>Within 30 days for an exchange<\/p>",
+            "adding_border": false
+          }
+        },
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-4": {
+          "type": "item",
+          "settings": {
+            "icon_svg": "support",
+            "custom_svg": "",
+            "icon_width": 30,
+            "icon_width_mb": 30,
+            "link": "",
+            "open_link": false,
+            "top_text": "",
+            "title": "Premium Support",
+            "content": "<p>Outstanding premium support<\/p>",
+            "adding_border": false
+          }
+        }
+      },
+      "block_order": [
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-1",
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-2",
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-3",
+        "template--20958100226352__cef9818d-d174-4a85-935f-31cd9035f495-item-4"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hdt-icon-box__title {font-weight: 500;}"
+      ],
+      "settings": {
+        "background-color": "",
+        "background-color_full": "",
+        "heading_align": "center",
+        "sec_heading": "",
+        "heading_tag": "h3",
+        "heading_size": "h4",
+        "sec_heading2": "",
+        "heading_size2": "h4",
+        "sec_subheading": "",
+        "subheading_size": "hdt-text-base",
+        "sec_subheading2": "",
+        "subheading_size2": "lg",
+        "heading_reverse": false,
+        "heading_gap": 29,
+        "sec_heading_spacing": 30,
+        "sec_subheading_btm": "",
+        "sec_subheading_btm2": "",
+        "subheading_size_btm": "lg",
+        "h_btm_btn_text": "",
+        "h_btm_btn_link": "",
+        "h_btm_btn_bgcolor_1st": "#000000",
+        "h_btm_btn_txtcolor_1st": "#ffffff",
+        "h_btm_btn_text2": "",
+        "h_btm_btn_link2": "",
+        "btm_btn_text": "SHOP NOW",
+        "btm_btn_link": "",
+        "btm_btn_bgcolor": "#000000",
+        "btm_btn_txtcolor": "#ffffff",
+        "icon_pos_center": true,
+        "icon_pos_center_mb": true,
+        "icon_circle": false,
+        "space_icon_heading": "medium",
+        "size_heading": "medium",
+        "heading_uppercase": false,
+        "space_heading_content": "small",
+        "col_dk": "4",
+        "col_tb": "2",
+        "col_mb": "1",
+        "carousel_mobile": true,
+        "border_style": "1",
+        "fullwidth": true,
+        "boxed_fullwidth": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_rate": 75
+      }
+    },
+    "custom_compare_section_RR37T4": {
+      "type": "custom-compare-section",
+      "blocks": {
+        "feature_K8x7Gh": {
+          "type": "feature",
+          "settings": {
+            "label": "Best For",
+            "value_left": "Targeted treatments, travel, small spaces",
+            "value_right": "Full-body healing, deep restoration"
+          }
+        },
+        "feature_V3z3Yr": {
+          "type": "feature",
+          "settings": {
+            "label": "Best For",
+            "value_left": "Targeted treatments, travel, small spaces",
+            "value_right": "Full-body healing, deep restoration"
+          }
+        },
+        "feature_BMbdGA": {
+          "type": "feature",
+          "settings": {
+            "label": "Best For",
+            "value_left": "Targeted treatments, travel, small spaces",
+            "value_right": "Full-body healing, deep restoration"
+          }
+        },
+        "feature_rxDfUd": {
+          "type": "feature",
+          "settings": {
+            "label": "Best For",
+            "value_left": "Targeted treatments, travel, small spaces",
+            "value_right": "Full-body healing, deep restoration"
+          }
+        },
+        "button_GTPwJt": {
+          "type": "button",
+          "settings": {
+            "text": "BUY NOW",
+            "link": "",
+            "button_color": "#3f2751",
+            "text1": "BUY NOW",
+            "link1": "",
+            "button_color1": "#3f2751"
+          }
+        }
+      },
+      "block_order": [
+        "feature_K8x7Gh",
+        "feature_V3z3Yr",
+        "feature_BMbdGA",
+        "feature_rxDfUd",
+        "button_GTPwJt"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Which Mat Is Right for You?",
+        "textt_color": "#472353",
+        "background_color": "#fef2dc",
+        "image_left": "shopify:\/\/shop_images\/image_430.png",
+        "title_left": "BioMat® Mini",
+        "image_right": "shopify:\/\/shop_images\/image_418.png",
+        "title_right": "BioMat® Professional"
+      }
+    }
+  },
+  "order": [
+    "c28ddbdb-d0df-4b86-9b0a-674df42ecc5c",
+    "icon_box_hNA8BT",
+    "banner_ayMFHG",
+    "custom_discount_section_LqyUhM",
+    "image_with_text_ddJmnd",
+    "image_with_text_yDEigY",
+    "image_with_textblocks_2_b447DL",
+    "image_with_textblocks_PVHVYd",
+    "icon_box_7zc9mj",
+    "custom_textbox_step_TjjhHA",
+    "custom_faq_b7WB7j",
+    "rich_text_YnfBpw",
+    "slideshow_Yn9HLk",
+    "testimonials_section_yxQ6eW",
+    "25d95633-b21f-43fa-90ad-eef09163772b",
+    "282a0160-505d-43ff-b601-043a5a327bc2",
+    "d81e394c-3467-4709-a303-1d274f42da41",
+    "5a75954e-0672-460a-9a96-1f07a182b8d7",
+    "282a0160-505d-43ff-b601-043a5a327bc1",
+    "622f5d6a-09b6-4b2d-ad46-6ded3943164b",
+    "51599d10-cb42-475f-a7c1-94de5836c125",
+    "2114b9b3-c579-4b90-90d4-7c53d71f6449",
+    "cef9818d-d174-4a85-935f-31cd9035f495",
+    "custom_compare_section_RR37T4"
+  ]
+}

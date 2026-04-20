@@ -1,0 +1,57 @@
+.hdt-footer-section .bottom_heading .footer_bottom_p {
+  text-align: center;
+  margin: 0 3rem;
+  font-size:14px;
+}
+/*===================================== contact page =====================================*/
+.contact-checkbox-block{
+  display: flex;
+  color: #000;
+  text-align: left;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+.contact-checkbox-block .checkbox-contact{
+  width: 50px;
+  height: 20px;
+  padding: 0;
+}
+.contact-checkbox-block .checkbox-label{
+  font-size: 16px;
+  margin-top: -5px;
+}
+
+/*===================================== contact page end =====================================*/
+@media only screen and (max-width: 900px){
+  .hdt-footer-section .bottom_heading .footer_bottom_p {
+      margin: 0;
+  }
+}
+
+.hdt-navigation .hdt-has-children .hdt-sub-menu .hdt-menu-list .hdt-menu-item .hdt-menu-link {
+    color: #fff !important;
+    padding-bottom: 20px;
+    display: inline-block;
+    font-size: 14px;
+    column-gap: 8px;
+    text-decoration: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-family: Boston;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+}
+
+#block_id-slide_label_aFX4F3 .hdt-slide_subheading{
+  width: 100%;
+  justify-content: center;
+  margin-bottom: 5rem;
+}
+#shopify-section-template--26024051933479__custom_faq_mxVWpe .custom-faq-section h2,
+#shopify-section-template--26024051933479__custom_faq_mxVWpe .custom-faq-section .faq-question,
+#shopify-section-template--26024051933479__custom_faq_mxVWpe .custom-faq-section .faq-item.open .faq-answer{
+  color: #472353 !important;
+}

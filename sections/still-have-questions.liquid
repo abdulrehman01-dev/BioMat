@@ -1,0 +1,289 @@
+{% style %}
+  .shq-section {
+    width: 100%;
+  }
+  .shq-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .shq-heading {
+    font-size: 48px;
+    font-weight: 600;
+    text-align: center;
+    margin: 0 0 35px 0;
+    line-height: 1.2;
+  }
+  .shq-cards {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: stretch;
+  }
+  .shq-card {
+    position: relative;
+    flex: 1;
+    max-width: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 35px 25px 30px;
+  }
+  .shq-card-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+  .shq-icon-wrap {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+    flex-shrink: 0;
+  }
+  .shq-icon-wrap img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+  }
+  .shq-card-title {
+    font-family: 'Literaturnaya';
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0 0 8px 0;
+    line-height: 1.3;
+    letter-spacing: 0.3px;
+  }
+  .shq-card-text {
+    font-family: Boston;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    opacity: 0.9;
+  }
+  .shq-card-text p {
+    margin: 0;
+  }
+  @media (max-width: 900px) {
+    .shq-heading {
+      font-size: 30px;
+      margin-bottom: 28px;
+    }
+    .shq-cards {
+      gap: 16px;
+    }
+    .shq-card {
+      padding: 28px 18px 24px;
+    }
+    .shq-icon-wrap {
+      width: 60px;
+      height: 60px;
+    }
+    .shq-icon-wrap img {
+      width: 30px;
+      height: 30px;
+    }
+  }
+  @media (max-width: 600px) {
+    .shq-heading {
+      font-size: 30px;
+      margin-bottom: 24px;
+    }
+    .shq-cards {
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+    .shq-card {
+      max-width: 70%;
+      width: 100%;
+      padding: 25px 20px 22px;
+      flex-direction: column;
+      text-align: center;
+      gap: 16px;
+    }
+    .shq-icon-wrap {
+      margin-bottom: 0;
+      width: 70px;
+      height: auto;
+      flex-shrink: 0;
+    }
+    .shq-icon-wrap img {
+      width: 28px;
+      height: 28px;
+    }
+    .shq-card-title {
+      font-size: 20px;
+      margin-bottom: 4px;
+    }
+    .shq-card-text {
+      font-size: 15px;
+    }
+  }
+{% endstyle %}
+
+<div class="shq-section" style="background-color: {{ section.settings.bg_color }}; padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px;">
+  <div class="shq-container">
+    {% if section.settings.heading != blank %}
+      <h2 class="shq-heading" style="color: {{ section.settings.heading_color }};">{{ section.settings.heading }}</h2>
+    {% endif %}
+    <div class="shq-cards">
+      {% for block in section.blocks %}
+        <div class="shq-card" style="background-color: {{ section.settings.card_bg_color }}; border-radius: {{ section.settings.card_radius }}px;" {{ block.shopify_attributes }}>
+          <div class="shq-icon-wrap" style="background-color: {{ section.settings.icon_bg_color }};">
+            {% if block.settings.icon != blank %}
+              <img src="{{ block.settings.icon | image_url: width: 80 }}" alt="{{ block.settings.title }}" width="40" height="40" loading="lazy">
+            {% endif %}
+          </div>
+          <div class="shq-card-content">
+            {% if block.settings.title != blank %}
+              <h3 class="shq-card-title" style="color: {{ section.settings.card_text_color }};">{{ block.settings.title }}</h3>
+            {% endif %}
+            {% if block.settings.text != blank %}
+              <div class="shq-card-text" style="color: {{ section.settings.card_text_color }};">{{ block.settings.text }}</div>
+            {% endif %}
+          </div>
+          {% if block.settings.link != blank %}
+            <a href="{{ block.settings.link }}" class="shq-card-link" aria-label="{{ block.settings.title }}"></a>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Still Have Questions",
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Still Have Questions?"
+    },
+    {
+      "type": "color",
+      "id": "heading_color",
+      "label": "Heading Color",
+      "default": "#4A2040"
+    },
+    {
+      "type": "color",
+      "id": "bg_color",
+      "label": "Section Background",
+      "default": "#F5F0E8"
+    },
+    {
+      "type": "color",
+      "id": "card_bg_color",
+      "label": "Card Background",
+      "default": "#4A2040"
+    },
+    {
+      "type": "color",
+      "id": "icon_bg_color",
+      "label": "Icon Circle Background",
+      "default": "#3A1833"
+    },
+    {
+      "type": "color",
+      "id": "card_text_color",
+      "label": "Card Text Color",
+      "default": "#FFFFFF"
+    },
+    {
+      "type": "range",
+      "id": "card_radius",
+      "label": "Card Border Radius",
+      "min": 0,
+      "max": 30,
+      "step": 1,
+      "default": 12,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Padding Top",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 50,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Padding Bottom",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "default": 50,
+      "unit": "px"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "card",
+      "name": "Contact Card",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "icon",
+          "label": "Icon Image"
+        },
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title",
+          "default": "Phone Number"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Description",
+          "default": "<p>888.524.6628<br>909.697.4114</p>"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Still Have Questions",
+      "blocks": [
+        {
+          "type": "card",
+          "settings": {
+            "title": "Phone Number",
+            "text": "<p>888.524.6628<br>909.697.4114</p>"
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "title": "E-Mail",
+            "text": "<p>connect@biomat.com</p>"
+          }
+        },
+        {
+          "type": "card",
+          "settings": {
+            "title": "Live Chat",
+            "text": "<p>Click Live Chat Below</p>"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

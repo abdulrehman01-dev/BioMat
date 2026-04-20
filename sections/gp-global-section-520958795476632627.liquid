@@ -1,0 +1,1640 @@
+
+    {% render 'gp-head', isThemeSection: true %}
+    
+    <style>@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf) format('truetype');
+}
+
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfMZg.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYMZg.ttf) format('truetype');
+}
+.gps-520958795476632627 .gp-relative{position:relative}.gps-520958795476632627 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-520958795476632627 .gp-mb-0{margin-bottom:0}.gps-520958795476632627 .gp-inline-block{display:inline-block}.gps-520958795476632627 .gp-flex{display:flex}.gps-520958795476632627 .gp-inline-flex{display:inline-flex}.gps-520958795476632627 .gp-grid{display:grid}.gps-520958795476632627 .\!gp-hidden{display:none!important}.gps-520958795476632627 .gp-hidden{display:none}.gps-520958795476632627 .gp-h-auto{height:auto}.gps-520958795476632627 .gp-h-full{height:100%}.gps-520958795476632627 .gp-w-full{width:100%}.gps-520958795476632627 .gp-max-w-full{max-width:100%}.gps-520958795476632627 .gp-flex-none{flex:none}.gps-520958795476632627 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-520958795476632627 .gp-flex-col{flex-direction:column}.gps-520958795476632627 .gp-items-center{align-items:center}.gps-520958795476632627 .gp-justify-center{justify-content:center}.gps-520958795476632627 .gp-overflow-hidden{overflow:hidden}.gps-520958795476632627 .gp-break-words{overflow-wrap:break-word}.gps-520958795476632627 .gp-text-center{text-align:center}.gps-520958795476632627 .gp-no-underline{text-decoration-line:none}.gps-520958795476632627 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-520958795476632627 .gp-duration-200{transition-duration:.2s}.gps-520958795476632627 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-520958795476632627 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-520958795476632627 .disabled\:gp-opacity-30:disabled{opacity:.3}.gps-520958795476632627 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-520958795476632627 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-520958795476632627 .tablet\:\!gp-hidden{display:none!important}.gps-520958795476632627 .tablet\:gp-hidden{display:none}.gps-520958795476632627 .tablet\:gp-h-auto{height:auto}.gps-520958795476632627 .tablet\:gp-flex-none{flex:none}}@media (max-width:767px){.gps-520958795476632627 .mobile\:\!gp-hidden{display:none!important}.gps-520958795476632627 .mobile\:gp-hidden{display:none}.gps-520958795476632627 .mobile\:gp-h-auto{height:auto}.gps-520958795476632627 .mobile\:gp-flex-none{flex:none}}.gps-520958795476632627 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-520958795476632627 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}</style>
+    
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--pl:none;--pl-tablet:none;--pl-mobile:none;--pr:none;--pr-tablet:none;--pr-mobile:none"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"#472353","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gn_PkPTni7"}' data-id="gn_PkPTni7" id="gn_PkPTni7" data-same-height-subgrid-container class="gn_PkPTni7 gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--op-mobile:100%;--bblr:0px;--bbrr:0px;--btlr:0px;--btrr:0px;--pt:40px;--pb:40px;--pt-mobile:20px;--pl-mobile:10px;--pb-mobile:20px;--pr-mobile:10px;--cg:32px;--gtc:minmax(0, 12fr);--w:100%;--w-tablet:100%;--w-mobile:100%;--bgc:#472353;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gPhKH0N_Lu gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gjmRPtIrtc"}' data-id="gjmRPtIrtc" id="gjmRPtIrtc" data-same-height-subgrid-container class="gjmRPtIrtc gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--radius:var(--g-radius-none);--cg:8px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gBlfhSfDtc gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gKqWPSB8Ox"}' data-id="gKqWPSB8Ox" id="gKqWPSB8Ox" data-same-height-subgrid-container class="gKqWPSB8Ox gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--radius:var(--g-radius-none);--cg:8px;--gtc:minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr) minmax(0, 3fr);--gtc-mobile:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gjM5UWoFZU gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gUSYAnSEiT"}' data-id="gUSYAnSEiT" id="gUSYAnSEiT" data-same-height-subgrid-container class="gUSYAnSEiT gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#e2e2e2;--bw:1px 1px 1px 1px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--mb:18px;--pt:10px;--pl:10px;--pb:10px;--pr:10px;--cg:8px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gW5pvL8jfU gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gnXULFoAQN"
+        class="gnXULFoAQN"
+        style="--ta:center;--mt:0px;--ml:0px;--mb:18px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-heading, heading);--size:21px;--size-tablet:41px;--size-mobile:36px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#F9F4E7;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggnXULFoAQN_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gRSt4-rmhg"
+        class="gRSt4-rmhg"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggRSt4-rmhg_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-gRSt4-rmhg">
+        .gRSt4-rmhg {
+
+}
+.gRSt4-rmhg p {
+
+}
+      </style>
+    <div gp-el-wrapper  class="gSnpr0lqDJ ">
+      
+    
+    <div class="gp-flex" >
+    <div
+      data-id="gSnpr0lqDJ"
+       style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll">
+     
+     <ul
+        class="gp-inline-flex gp-flex-col"
+        style="--gg:10px"
+        >
+        
+    <li
+      data-index="0" data-id="gqebVMbjlm"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gSnpr0lqDJ"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gSRQ4xcuIA gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gMSe0nTb4-"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930680 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gMSe0nTb4-"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="g2DXeNqaNt gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g6_FZmc7m1"
+        class="g6_FZmc7m1"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg6_FZmc7m1_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="1" data-id="gCJEu_HOYa"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gSnpr0lqDJ"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gYnDR_2JbO gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gMv1Y9G43q"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930680 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gMv1Y9G43q"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gcya6usZai gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gUhaK-AQuG"
+        class="gUhaK-AQuG"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggUhaK-AQuG_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="2" data-id="gso9L2EARw"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gSnpr0lqDJ"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gi-t9Qgtj6 gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gVD9W2Aqq-"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930681 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gVD9W2Aqq-"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gdY5I2DzQo gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="glHIjPw_Wc"
+        class="glHIjPw_Wc"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gglHIjPw_Wc_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+      </ul>
+  </div>
+  </div>
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gYS6RqVBav gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"g_bW1vv1qU"}' data-id="g_bW1vv1qU" id="g_bW1vv1qU" data-same-height-subgrid-container class="g_bW1vv1qU gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#e2e2e2;--bw:1px 1px 1px 1px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--mb:18px;--pt:10px;--pl:10px;--pb:10px;--pr:10px;--cg:8px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gnn8otLdzl gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="grT9IvTq7x"
+        class="grT9IvTq7x"
+        style="--ta:center;--mt:0px;--ml:0px;--mb:18px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-heading, heading);--size:21px;--size-tablet:41px;--size-mobile:36px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#F9F4E7;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggrT9IvTq7x_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g4u4Qfh1Np"
+        class="g4u4Qfh1Np"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg4u4Qfh1Np_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-g4u4Qfh1Np">
+        .g4u4Qfh1Np {
+
+}
+.g4u4Qfh1Np p {
+
+}
+      </style>
+    <div gp-el-wrapper  class="gmNqqWD6U3 ">
+      
+    
+    <div class="gp-flex" >
+    <div
+      data-id="gmNqqWD6U3"
+       style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll">
+     
+     <ul
+        class="gp-inline-flex gp-flex-col"
+        style="--gg:10px"
+        >
+        
+    <li
+      data-index="0" data-id="gSeUffmXPC"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gmNqqWD6U3"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="guomHrYa9I gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gd-TB8Vthe"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930683 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gd-TB8Vthe"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gcvBclaOMv gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gUnPi4lF-a"
+        class="gUnPi4lF-a"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggUnPi4lF-a_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="1" data-id="g4o_UdPFWx"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gmNqqWD6U3"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gssxEHk1Ec gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="ggNGVwr3JZ"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930684 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto ggNGVwr3JZ"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gmOb3DkeZy gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gJ9ZQ962rB"
+        class="gJ9ZQ962rB"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggJ9ZQ962rB_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="2" data-id="gvvANWcEYL"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gmNqqWD6U3"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="g4TqGYyCuw gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gkF6Px6pa1"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930684 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gkF6Px6pa1"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gk7ygWJ-Ux gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gBMAKGQA39"
+        class="gBMAKGQA39"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggBMAKGQA39_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="3" data-id="gWVpqViWNe"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gmNqqWD6U3"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gb1WJ-69LG gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gYEFtb48DH"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930685 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gYEFtb48DH"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gNiQMLjzhN gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gK14Bdv3rB"
+        class="gK14Bdv3rB"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggK14Bdv3rB_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="4" data-id="g2UJeQURF4"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gmNqqWD6U3"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gczDwUF5tj gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="giLHOqKbS-"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930686 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto giLHOqKbS-"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gSeZeOZhTv gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g51sAf-EPa"
+        class="g51sAf-EPa"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg51sAf-EPa_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+      </ul>
+  </div>
+  </div>
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="ggMIoPfF4u gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gQVIM2_GmD"}' data-id="gQVIM2_GmD" id="gQVIM2_GmD" data-same-height-subgrid-container class="gQVIM2_GmD gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#e2e2e2;--bw:1px 1px 1px 1px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--mb:18px;--pt:10px;--pl:10px;--pb:10px;--pr:10px;--cg:8px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gnLqt4Y5Ju gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gNgZJRvvVH"
+        class="gNgZJRvvVH"
+        style="--ta:center;--mt:0px;--ml:0px;--mb:18px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-heading, heading);--size:21px;--size-tablet:41px;--size-mobile:36px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#F9F4E7;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggNgZJRvvVH_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gF1whKxZyU"
+        class="gF1whKxZyU"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggF1whKxZyU_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-gF1whKxZyU">
+        .gF1whKxZyU {
+
+}
+.gF1whKxZyU p {
+
+}
+      </style>
+    <div gp-el-wrapper  class="gsk-BcuTM2 ">
+      
+    
+    <div class="gp-flex" >
+    <div
+      data-id="gsk-BcuTM2"
+       style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll">
+     
+     <ul
+        class="gp-inline-flex gp-flex-col"
+        style="--gg:10px"
+        >
+        
+    <li
+      data-index="0" data-id="gdomTeMLeD"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gEZmoKfYrA gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="go2sh6SaHN"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930688 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto go2sh6SaHN"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="ggrJLnc5BA gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gZBy0dL7DM"
+        class="gZBy0dL7DM"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggZBy0dL7DM_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="1" data-id="gs_xQ-WVsg"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="g0GodB34n8 gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gpexPMCoLy"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930689 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gpexPMCoLy"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gkcFkfQNay gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gNM-mR0ZuB"
+        class="gNM-mR0ZuB"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggNM-mR0ZuB_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="2" data-id="ghGszFo7Ph"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gSj3vaKcQk gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="g3OA68_Zmz"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930689 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto g3OA68_Zmz"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gYbUz7bMWr gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gr0trmvvA0"
+        class="gr0trmvvA0"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggr0trmvvA0_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="3" data-id="g1X74W3c7J"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gjDQhQWsyR gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="ghkRLuA205"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930690 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto ghkRLuA205"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gueLg4cO5B gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gaVDTdHpI7"
+        class="gaVDTdHpI7"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggaVDTdHpI7_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="4" data-id="gIxyF5h7v7"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="g-mwHizmte gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="g9T42YNriW"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930691 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto g9T42YNriW"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gvQudyl-49 gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gnaWTytoko"
+        class="gnaWTytoko"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggnaWTytoko_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="5" data-id="g4J4oooyTA"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="g6PNeWDLHf gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gBqm8PiqE3"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930692 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gBqm8PiqE3"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gntpk7zzJz gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gJKrtdqH8n"
+        class="gJKrtdqH8n"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggJKrtdqH8n_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="6" data-id="gNhXlkW1X_"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gsk-BcuTM2"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="g_2TPh7Vie gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gkhu5cGAuq"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930693 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gkhu5cGAuq"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="g6B3YC7nAh gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gyz48Lr00S"
+        class="gyz48Lr00S"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggyz48Lr00S_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+      </ul>
+  </div>
+  </div>
+  
+      </div>
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div><div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gFO_ldYDLk gp-relative gp-flex gp-flex-col"
+    >
+      
+    
+
+    
+
+    
+    <gp-row gp-data='{"background":{"desktop":{"attachment":"scroll","color":"transparent","image":{"height":0,"src":"","width":0},"position":{"x":50,"y":50},"repeat":"no-repeat","size":"cover","type":"color"}},"uid":"gTBZAS-O7A"}' data-id="gTBZAS-O7A" id="gTBZAS-O7A" data-same-height-subgrid-container class="gTBZAS-O7A gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--b:solid;--bc:#e2e2e2;--bw:1px 1px 1px 1px;--shadow:none;--d:grid;--d-mobile:grid;--d-tablet:grid;--op:100%;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--mb:18px;--pt:10px;--pl:10px;--pb:10px;--pr:10px;--cg:8px;--gtc:minmax(0, 12fr);--w:var(--g-ct-w, 1200px);--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="gmtKYfbE_j gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gDT9bukSds"
+        class="gDT9bukSds"
+        style="--ta:center;--mt:0px;--ml:0px;--mb:18px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-heading, heading);--size:21px;--size-tablet:41px;--size-mobile:36px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--weight:bold;--c:#F9F4E7;word-break:break-word;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggDT9bukSds_text | replace: '$locationOrigin', locationOrigin }}
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g6WOYkealc"
+        class="g6WOYkealc"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg6WOYkealc_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-g6WOYkealc">
+        .g6WOYkealc {
+
+}
+.g6WOYkealc p {
+
+}
+      </style>
+    <div gp-el-wrapper  class="gwFomFhw0m ">
+      
+    
+    <div class="gp-flex" >
+    <div
+      data-id="gwFomFhw0m"
+       style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll">
+     
+     <ul
+        class="gp-inline-flex gp-flex-col"
+        style="--gg:10px"
+        >
+        
+    <li
+      data-index="0" data-id="gOBklurToT"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gwFomFhw0m"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gxCkDVqKMm gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="g_LdTAgUiS"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930696 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto g_LdTAgUiS"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gogSELftut gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gQkBDKEgap"
+        class="gQkBDKEgap"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggQkBDKEgap_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="1" data-id="gtLhNWX8Z8"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gwFomFhw0m"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gfpVazVDWT gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gtON7XQp5K"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930697 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gtON7XQp5K"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gStvUaGK5v gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="geDM0Tjq7N"
+        class="geDM0Tjq7N"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggeDM0Tjq7N_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+    <li
+      data-index="2" data-id="gKIGyITZ8u"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-gwFomFhw0m"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="gZy6zVEyYV gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="g2o4r4eXvQ"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930698 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto g2o4r4eXvQ"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gmHouejpkt gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gV0QpAS10H"
+        class="gV0QpAS10H"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggV0QpAS10H_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+      </ul>
+  </div>
+  </div>
+  
+      </div>
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gLI9VWtjAY"
+        class="gLI9VWtjAY"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mt:20px;--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggLI9VWtjAY_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-gLI9VWtjAY">
+        .gLI9VWtjAY {
+
+}
+.gLI9VWtjAY p {
+
+}
+      </style>
+    <div gp-el-wrapper  class="ghGT5XJyXR ">
+      
+    
+    <div class="gp-flex" >
+    <div
+      data-id="ghGT5XJyXR"
+       style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb:4px;--w:100%;--w-tablet:100%;--w-mobile:100%;--ta:left;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll">
+     
+     <ul
+        class="gp-inline-flex gp-flex-col"
+        style="--gg:10px"
+        >
+        
+    <li
+      data-index="0" data-id="gSbFki84Ep"
+      class="gp-icon-list-item gp-flex gp-w-full gp-items-center gp-child-item-ghGT5XJyXR"
+      style="--cg:10px"
+    >
+    <div
+      data-same-height-display-contents
+      
+      class="ghKHLOPkUa gp-relative gp-flex gp-flex-col"
+    >
+      
+    <div
+      role="presentation"
+      data-id="gxtOhZJ-gv"
+      style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--ta:center"
+      class="gp-group/image gp-relative force-publish-1771029930699 gp-flex-none gp-h-auto mobile:gp-flex-none mobile:gp-h-auto tablet:gp-flex-none tablet:gp-h-auto gxtOhZJ-gv"
+    >
+      <div
+        
+        style="border-radius:inherit;--jc:center"
+        class="gp-h-full gp-w-full gp-flex pointer-events-auto"
+      >
+        
+    <img
+      alt="Alt image" width="1080" height="1080" draggable="false" quality-type quality-percent data-sizes="auto" sizes="100vw" src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" isNotLazyload="true" srcset base-src="{{ "gempages_500798890782491421-f14f3582-6373-4885-a9b8-945bb8215192.png" | file_url }}" loading="lazy"
+      id=""
+      style="--w:20px;--w-tablet:20px;--w-mobile:20px;--h:auto;--h-tablet:auto;--h-mobile:auto;--radius:var(--g-radius-none);--aspect:1/1;--aspect-tablet:1/1;--aspect-mobile:1/1;--objf:cover"
+      class="gp-inline-block gp-w-full gp-max-w-full gp_lazyload"
+    />
+      </div>
+    </div>
+  
+    </div><div
+      data-same-height-display-contents
+      
+      class="gk2nZ6EcXh gp-relative gp-flex gp-flex-col gp-w-full"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gJzwGEcsVF"
+        class="gJzwGEcsVF"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:left;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:15px;--size-tablet:16px;--size-mobile:14px;--lh:180%;--lh-tablet:180%;--lh-mobile:180%;--c:#FFFFFF;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.ggJzwGEcsVF_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+    </div>
+  </li>
+      </ul>
+  </div>
+  </div>
+  
+      </div>
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="g7nb6Kmrq-"
+        class="g7nb6Kmrq-"
+        style="--ta:left;--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mt:20px;--mb:4px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:left">
+        <div
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--line-clamp:unset;--line-clamp-tablet:unset;--line-clamp-mobile:unset;--fs:normal;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--size:15px;--size-tablet:13px;--size-mobile:12px;--lh:130%;--lh-tablet:130%;--lh-mobile:130%;--ls:normal;--weight:bold;--c:#F9F4E7;word-break:break-word;--bgc:transparent;--bgi:url();--bgp:50% 50%;--bgs:cover;--bgr:no-repeat;--bga:scroll;overflow:hidden;--tdl:"
+        >
+          {{ section.settings.gg7nb6Kmrq-_text | replace: '$locationOrigin', locationOrigin }}
+        </div>
+      </div>
+    </div>
+    
+      <style id="custom-css-g7nb6Kmrq-">
+        .g7nb6Kmrq- {
+
+}
+.g7nb6Kmrq- p {
+
+}
+      </style>
+    
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+    <gp-button
+      gp-data='{"btnLink":{"link":"https://biomatofficial.biomat.com","selectedTab":"custom","target":"_self","title":"Amethyst Pillow"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--radius:var(--g-radius-none);--mb-mobile:0px;--mb-tablet:12px;--ta:center" >
+        <style>[data-id="gHYrzLqmuh"].gp-button-base::before, [data-id="gHYrzLqmuh-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #000000;
+  
+    
+      border-bottom-left-radius: 300px;
+      border-bottom-right-radius: 300px;
+      border-top-left-radius: 300px;
+      border-top-right-radius: 300px;
+      
+  
+    }
+  
+      
+  [data-id="gHYrzLqmuh"]:hover::before, [data-id="gHYrzLqmuh-interaction"]:hover::before {
+    border-style: solid;
+  border-width: 1px 1px 1px 1px;
+  border-color: #472353;
+  
+    
+  }</style>
+        
+        <a
+          data-id="gHYrzLqmuh" dataId="gHYrzLqmuh" data-state="idle" aria-label="<p>Shop Now!</p>"
+          
+          href="https://biomatofficial.biomat.com" target="_self"
+          style="--w:20%;--w-tablet:20%;--w-mobile:100%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:9px;--pb:9px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:12px;--pb-mobile:12px;--bblr:300px;--bbrr:300px;--btlr:300px;--btrr:300px;--hvr-bblr:300px;--hvr-bbrr:300px;--hvr-btlr:300px;--hvr-btrr:300px;--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:#B5B5B5;--bg:#FFFFFF;--hvr-c:#462354;--c:#000000;--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:16px;--size-tablet:20px;--size-mobile:14px;--lh:150%;--lh-tablet:150%;--lh-mobile:150%"
+          class="gHYrzLqmuh gp-text-center gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--ff:var(--g-font-Inter, 'Inter'), var(--g-font-body, body);--weight:400;--size:16px;--size-tablet:20px;--size-mobile:14px;--lh:150%;--lh-tablet:150%;--lh-mobile:150%;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      {{ section.settings.ggHYrzLqmuh_label }}
+    </span>
+        </div>
+        
+        </a>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "Promo Section" }],
+    "name": "Promo Section",
+    "tag": "section",
+    "class": "gps-520958795476632627 gps gpsi",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/biomat-4927/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=520958795476632627)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"},{"type":"html","id":"ggnXULFoAQN_text","label":"ggnXULFoAQN_text","default":"$700 Purchase"},{"type":"html","id":"ggRSt4-rmhg_text","label":"ggRSt4-rmhg_text","default":"<p>Choose from one of the following:</p>"},{"type":"html","id":"gg6_FZmc7m1_text","label":"gg6_FZmc7m1_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>SF10 Facial Serum</u></a> - $75 Value</p>"},{"type":"html","id":"ggUhaK-AQuG_text","label":"ggUhaK-AQuG_text","default":"<p>Detoxi™** (1 Bottle) - $120 Value</p>"},{"type":"html","id":"gglHIjPw_Wc_text","label":"gglHIjPw_Wc_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf3-face-mask?variant=48372844265767\" target=\"_blank\"><u>SF3 Microcurrent Facial Mask</u></a> - $85 Value</p>"},{"type":"html","id":"ggrT9IvTq7x_text","label":"ggrT9IvTq7x_text","default":"$1500 Purchase"},{"type":"html","id":"gg4u4Qfh1Np_text","label":"gg4u4Qfh1Np_text","default":"<p>Choose from one of the following:</p>"},{"type":"html","id":"ggUnPi4lF-a_text","label":"ggUnPi4lF-a_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/quantum-energy-pad?variant=48373246296359\" target=\"_blank\"><u>Quantum Energy Pad Mini Size</u></a> - $180 Value</p>"},{"type":"html","id":"ggJ9ZQ962rB_text","label":"ggJ9ZQ962rB_text","default":"<p>Aroma Stand - $200 Value</p>"},{"type":"html","id":"ggBMAKGQA39_text","label":"ggBMAKGQA39_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>SF10 Facial Serum</u></a> (3 Bottle) - $225 Value</p>"},{"type":"html","id":"ggK14Bdv3rB_text","label":"ggK14Bdv3rB_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf3-face-mask?variant=48372844265767\" target=\"_blank\"><u>SF3 Microcurrent Facial Mask</u></a> (30 Masks) - $255 Value</p>"},{"type":"html","id":"gg51sAf-EPa_text","label":"gg51sAf-EPa_text","default":"<p>Detoxi™** (3 Bottles) - $280 Value</p>"},{"type":"html","id":"ggNgZJRvvVH_text","label":"ggNgZJRvvVH_text","default":"$2,000 Purchase"},{"type":"html","id":"ggF1whKxZyU_text","label":"ggF1whKxZyU_text","default":"<p>Choose from one of the following:</p>"},{"type":"html","id":"ggZBy0dL7DM_text","label":"ggZBy0dL7DM_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/quantum-energy-pad?variant=48373246296359\" target=\"_blank\"><u>Quantum Energy Pad Mini Size</u></a> + <a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>1 Bottle SF10 Serum</u></a> - $255 Value</p>"},{"type":"html","id":"ggNM-mR0ZuB_text","label":"ggNM-mR0ZuB_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/amethyst-pillow?variant=44024354275623\" target=\"_blank\"><u>Amethyst Pillow</u></a> - $380 Value</p>"},{"type":"html","id":"ggr0trmvvA0_text","label":"ggr0trmvvA0_text","default":"<p>Amethyst Cushion - $380 Value</p>"},{"type":"html","id":"ggaVDTdHpI7_text","label":"ggaVDTdHpI7_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>SF10 Facial Serum</u></a> (3 Bottles) + Aroma Stand - $425 Value</p>"},{"type":"html","id":"ggnaWTytoko_text","label":"ggnaWTytoko_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf3-face-mask?variant=48372844265767\" target=\"_blank\"><u>SF3 Microcurrent Facial Mask</u></a> (30 Masks) + Aroma Stand - $455 Value</p>"},{"type":"html","id":"ggJKrtdqH8n_text","label":"ggJKrtdqH8n_text","default":"<p>Detoxi Salts (3 Bottles) + Aroma Stand - $480 Value</p>"},{"type":"html","id":"ggyz48Lr00S_text","label":"ggyz48Lr00S_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/quantum-energy-pad?variant=44340944863527\" target=\"_blank\"><u>Quantum Energy Pad Pro Size </u></a>- $480 Value</p>"},{"type":"html","id":"ggDT9bukSds_text","label":"ggDT9bukSds_text","default":"$3000+ Purchase"},{"type":"html","id":"gg6WOYkealc_text","label":"gg6WOYkealc_text","default":"<p>Choose from one of the following Bundles:</p>"},{"type":"html","id":"ggQkBDKEgap_text","label":"ggQkBDKEgap_text","default":"<p>The Bed Bundle: &nbsp;<a href=\"https://biomatofficial.biomat.com/products/quantum-energy-pad?variant=44340944863527\" target=\"_blank\"><u>Quantum Energy Pad Professional size</u></a> + <a href=\"https://biomatofficial.biomat.com/products/germanium-power-pad?variant=44341085569319\" target=\"_blank\"><u>Germanium Pad Professional size</u></a> - $660 Value</p>"},{"type":"html","id":"ggeDM0Tjq7N_text","label":"ggeDM0Tjq7N_text","default":"<p>The BioMat Accessories Bundle: &nbsp;<a href=\"https://biomatofficial.biomat.com/products/amethyst-pillow\" target=\"_blank\"><u>Amethyst Pillow</u></a> + Detoxi Salts (1 Bottle) - $500 Value</p>"},{"type":"html","id":"ggV0QpAS10H_text","label":"ggV0QpAS10H_text","default":"<p>The Facial Rejuvenation Bundle: &nbsp;<a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>SF10 Facial Serum</u></a> + <a href=\"https://biomatofficial.biomat.com/products/sf3-face-mask\" target=\"_blank\"><u>SF3 Mask</u></a> + Aroma Stand = $360 Value</p>"},{"type":"html","id":"ggLI9VWtjAY_text","label":"ggLI9VWtjAY_text","default":"<p>AND you may also choose one of these following items:</p>"},{"type":"html","id":"ggJzwGEcsVF_text","label":"ggJzwGEcsVF_text","default":"<p><a href=\"https://biomatofficial.biomat.com/products/sf10-face-serum\" target=\"_blank\"><u>SF10 Facial Serum</u></a> (3 Pack) - $225 Value <strong><u>OR</u></strong> <a href=\"https://biomatofficial.biomat.com/products/sf3-face-mask?variant=48372844265767\" target=\"_blank\"><u>SF3 Microcurrent Facial Mask</u></a> (30 Masks) - $255 Value <u>OR</u> Detoxi (3 Bottles) - $280 Value</p>"},{"type":"html","id":"gg7nb6Kmrq-_text","label":"gg7nb6Kmrq-_text","default":"<p>Total value of bonuses for this purchase level is between $360 and $660.</p>"},{"type":"html","id":"ggHYrzLqmuh_label","label":"ggHYrzLqmuh_label","default":"<p>Shop Now!</p>"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

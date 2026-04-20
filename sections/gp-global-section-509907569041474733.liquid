@@ -1,0 +1,168 @@
+
+    {% render 'gp-head', isThemeSection: true %}
+    
+    <style>@font-face {
+  font-family: 'Alexandria';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/alexandria/v6/UMBCrPdDqW66y0Y2usFeQCH18mulUxBvI9rJTqbH.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Alexandria';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/alexandria/v6/UMBCrPdDqW66y0Y2usFeQCH18mulUxBvI9p7SabH.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Assistant';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtmZgEGE.ttf) format('truetype');
+}
+
+
+@font-face {
+  font-family: 'Assistant';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/assistant/v24/2sDPZGJYnIjSi6H75xkZZE1I0yCmYzzQtuZnEGE.ttf) format('truetype');
+}
+.gps-509907569041474733 .gp-relative{position:relative}.gps-509907569041474733 .gp-mx-auto{margin-left:auto;margin-right:auto}.gps-509907569041474733 .gp-mb-0{margin-bottom:0}.gps-509907569041474733 .gp-flex{display:flex}.gps-509907569041474733 .gp-inline-flex{display:inline-flex}.gps-509907569041474733 .gp-grid{display:grid}.gps-509907569041474733 .\!gp-hidden{display:none!important}.gps-509907569041474733 .gp-hidden{display:none}.gps-509907569041474733 .gp-h-full{height:100%}.gps-509907569041474733 .gp-max-w-full{max-width:100%}.gps-509907569041474733 .gp-grid-rows-\[1fr\]{grid-template-rows:1fr}.gps-509907569041474733 .gp-flex-col{flex-direction:column}.gps-509907569041474733 .gp-items-center{align-items:center}.gps-509907569041474733 .gp-justify-center{justify-content:center}.gps-509907569041474733 .gp-overflow-hidden{overflow:hidden}.gps-509907569041474733 .gp-break-words{overflow-wrap:break-word}.gps-509907569041474733 .gp-no-underline{text-decoration-line:none}.gps-509907569041474733 .gp-transition-colors{transition-duration:.15s;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-509907569041474733 .gp-duration-200{transition-duration:.2s}.gps-509907569041474733 .gp-ease-in-out{transition-timing-function:cubic-bezier(.4,0,.2,1)}.gps-509907569041474733 .disabled\:gp-btn-disabled:disabled{cursor:default}.gps-509907569041474733 .disabled\:gp-opacity-30:disabled{opacity:.3}.gps-509907569041474733 .gp-group\/button:active .group-active\/button\:\!gp-text-inherit{color:inherit!important}.gps-509907569041474733 .gp-group[data-state=loading] .group-data-\[state\=loading\]\:gp-invisible{visibility:hidden}@media (max-width:1024px){.gps-509907569041474733 .tablet\:\!gp-hidden{display:none!important}.gps-509907569041474733 .tablet\:gp-hidden{display:none}}@media (max-width:767px){.gps-509907569041474733 .mobile\:\!gp-hidden{display:none!important}.gps-509907569041474733 .mobile\:gp-hidden{display:none}}.gps-509907569041474733 .\[\&_\*\]\:gp-max-w-full *{max-width:100%}.gps-509907569041474733 .\[\&_p\]\:gp-whitespace-pre-line p{white-space:pre-line}</style>
+    
+  
+    
+    
+    
+
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+
+    
+        <section
+          class="gp-mx-auto gp-max-w-full [&_*]:gp-max-w-full {% if section.settings.section_preload == "false" %}gps-lazy {% endif %}"
+          style="--w:100%;--w-tablet:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--w-mobile:calc(var(--g-ct-w, 100%) + 2 * var(--g-ct-p, 15px));--pl:none;--pl-tablet:var(--g-ct-p, 15px);--pl-mobile:var(--g-ct-p, 15px);--pr:none;--pr-tablet:var(--g-ct-p, 15px);--pr-mobile:var(--g-ct-p, 15px)"
+        >
+          
+    <gp-row gp-data='{"background":{"desktop":{"color":"rgb(247, 243, 227)","type":"color"}},"uid":"gE7pMt7xQM"}' data-id="gE7pMt7xQM" id="gE7pMt7xQM" data-same-height-subgrid-container class="gE7pMt7xQM gp-relative gp-mx-auto gp-mb-0 gp-grid gp-max-w-full gp-transition-colors gp-duration-200 gp-ease-in-out [&_*]:gp-max-w-full gp-grid-rows-[1fr]" style="--mt:0px;--ml:auto;--mb:0px;--mr:auto;--pt:30px;--pl:0px;--pb:30px;--pr:0px;--cg:32px;--cg-tablet:32px;--gtc:minmax(0, 12fr);--gtc-tablet:minmax(0, 12fr);--gtc-mobile:minmax(0, 12fr);--w:100%;--bgc:rgb(247, 243, 227);--bgi:url();--pc:start">
+      
+
+      <div
+      data-same-height-display-contents
+      style="--jc:start"
+      class="ghfyiNUfEp gp-relative gp-flex gp-flex-col"
+    >
+      
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gg3TaD9HZl"
+        class="gg3TaD9HZl"
+        style="--ta:center;--d:block;--d-mobile:none;--d-tablet:block;--mt:0px;--ml:0px;--mb:32px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Assistant, 'Assistant'), var(--g-font-heading, heading);--size:68px;--size-tablet:52px;--size-mobile:50px;--ls:0px;--weight:bold;--c:rgb(71, 35, 82);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          <span style="font-size:59px;"><strong>DISCOUNTED OPEN BOX</strong></span><br><span style="font-size:59px;"><strong>UNITS AVAILABLE</strong></span>
+        </h2>
+      </div>
+    </div>
+    
+    {% assign locationOrigin = request.origin | append: routes.root_url | split: '/' | join: '/' %}
+    <div data-id="gBuzPENf2d"
+        class="gBuzPENf2d"
+        style="--ta:center;--d:none;--d-mobile:block;--d-tablet:none;--mt:0px;--ml:0px;--mb:32px;--mr:0px;--pt:0px;--pl:0px;--pb:0px;--pr:0px;--mt-mobile:0px;--ml-mobile:10px;--mb-mobile:18px;--mr-mobile:10px;--pt-mobile:0px;--pl-mobile:0px;--pb-mobile:0px;--pr-mobile:0px;--dynamic-source-color:#F4F4F4"
+      >
+      <div class="gp-flex" style="--jc:center">
+        <h2
+          data-gp-text
+          class=" gp-text-instant gp-text"
+          style="--w:100%;--w-tablet:100%;--w-mobile:100%;--tdt:auto;--ta:center;--ff:var(--g-font-Assistant, 'Assistant'), var(--g-font-heading, heading);--size:68px;--size-tablet:52px;--size-mobile:45px;--ls:0px;--weight:bold;--c:rgb(71, 35, 82);word-break:break-word;overflow:hidden;--tdl:"
+        >
+          <span style="font-size:36px;"><strong>DISCOUNTED OPEN BOX UNITS AVAILABLE</strong></span>
+        </h2>
+      </div>
+    </div>
+    
+    <gp-button
+      gp-data='{"btnLink":{"link":"","target":"_self"}}'
+      
+      class="gp-flex gp-flex-col"
+    >
+      <div style="--b:solid;--bc:#121212;--bw:0px;--shadow:none;--d:block;--d-mobile:block;--d-tablet:block;--op:100%;--bblr:8px;--bbrr:8px;--btlr:8px;--btrr:8px;--ml:0px;--mr:0px;--pl:0px;--pr:0px;--ta:center" >
+        <style>[data-id="g6X8uhKREw"].gp-button-base::before, [data-id="g6X8uhKREw-interaction"].gp-button-base::before {
+      
+    content: "";
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    pointer-events: none;
+    top: 0;
+    left: 0;
+    border-style: none;
+  border-width: 1px 1px 1px 1px;
+  
+  
+    
+      border-bottom-left-radius: 50px;
+      border-bottom-right-radius: 50px;
+      border-top-left-radius: 50px;
+      border-top-right-radius: 50px;
+      
+  
+    }
+  
+      
+  [data-id="g6X8uhKREw"]:hover::before, [data-id="g6X8uhKREw-interaction"]:hover::before {
+    
+    
+  }</style>
+        
+        <button
+          data-id="g6X8uhKREw" dataId="g6X8uhKREw" data-state="idle" aria-label="CALL 888-524-6628 FOR DETAILS!"
+          
+          type="button"
+          style="--w:51%;--w-tablet:51%;--w-mobile:77%;--h:Auto;--h-tablet:Auto;--h-mobile:Auto;--pl:24px;--pr:24px;--pt:8px;--pb:8px;--pl-mobile:24px;--pr-mobile:24px;--pt-mobile:8px;--pb-mobile:8px;--bblr:50px;--bbrr:50px;--btlr:50px;--btrr:50px;--hvr-bblr:50px;--hvr-bbrr:50px;--hvr-btlr:50px;--hvr-btrr:50px;--shadow:none;--bgi:;--hvr-bgi:;--hvr-bg:var(--g-c-highlight, highlight);--bg:#8F6534;--c:#F9F5E5;--ff:var(--g-font-Assistant, 'Assistant'), var(--g-font-heading, heading);--size:44px;--size-tablet:52px;--size-mobile:20px;--weight:bold"
+          class="g6X8uhKREw gp-button-base gp-group gp-relative gp-inline-flex gp-max-w-full gp-items-center gp-justify-center gp-no-underline gp-transition-colors gp-duration-200 disabled:gp-btn-disabled disabled:gp-opacity-30 "
+        >
+        
+        <div class="gp-inline-flex">
+          
+          
+    <span
+      data-gp-text
+      style="--ff:var(--g-font-Assistant, 'Assistant'), var(--g-font-heading, heading);--size:44px;--size-tablet:52px;--size-mobile:20px;--weight:bold;word-break:break-word"
+      class="gp-content-product-button group-active/button:!gp-text-inherit gp-relative gp-flex gp-h-full gp-items-center gp-overflow-hidden gp-break-words group-data-[state=loading]:gp-invisible [&_p]:gp-whitespace-pre-line gp-text button-text"
+    >
+      CALL 888-524-6628 FOR DETAILS!
+    </span>
+        </div>
+        
+        </button>
+      </div>
+      <script {% if section.settings.section_preload == "false" %}class="gps-link" delay {% else %}src{% endif %}="https://assets.gemcommerce.com/assets-v2/gp-button-v7-5.js?v={{ shop.metafields.GEMPAGES.ASSETS_VERSION }}" defer="defer"></script>
+    </gp-button>
+  
+    </div>
+
+      
+    </gp-row>
+  
+        </section>
+      
+  
+    
+{% schema %}
+  {
+    "presets": [{ "name": "Discounted Header" }],
+    "name": "Discounted Header",
+    "tag": "section",
+    "class": "gps-509907569041474733 gps gpsi",
+    "settings": [{"type":"paragraph","content":"Section design by GemPages. [Click here to start design](https://admin.shopify.com/store/biomat-4927/apps/gempages-cro/app/shopify/edit?pageType=THEME_SECTION&editorId=509907569041474733)"},{"type":"select","label":"Section Preload","id":"section_preload","options":[{"label":"On","value":"true"},{"label":"Off","value":"false"},{"label":"Off Lazy Script","value":"off_lazy_script"}],"default":"off_lazy_script"},{"type":"text","label":"Checksum","id":"checksum"}],
+    "blocks": [{"type": "@app"}],
+    "locales": {}
+  }
+{% endschema %}

@@ -1,0 +1,648 @@
+<!doctype html>
+  {%- liquid
+    assign iso_code  = request.locale.iso_code
+    assign config_rtl  = settings.right_to_left | default: 'enable-with-list'
+    assign is_rtl = false
+    assign dir = 'ltr'
+    if config_rtl == 'enable-with-list'
+      assign iso_code_ck = iso_code | split: '-' | first | append: ';' | prepend: ';'
+      assign lis_rtl = ';ae;ar;arc;bqi;ckb;dv;fa;glk;ha;he;kwh;ks;ku;mzn;nqo;pnb;ps;sd;ug;ur;yi;'
+      if lis_rtl contains iso_code_ck
+        assign is_rtl = true
+        assign dir = 'rtl'
+      endif
+    elsif config_rtl == 'enable'
+      assign is_rtl = true
+      assign dir = 'rtl'
+    endif
+  -%}
+<html class="no-js hdt-pr-img__effect-{{ settings.effect_secondary_image }} hdt-badge__shape-{{ settings.badge_shape }} dir--{{ dir }}{% if request.design_mode %} shopify-design-mode{% endif %}{% if settings.minimal_products %} hdt-minimal-products{% endif %}{% if settings.hidden_badges %} hdt-hidden-pr-badges{% endif %}{% if settings.hidden_quickview %} hdt-hidden-products-quickview{% endif %}{% if settings.hidden_wishlist %} hdt-hidden-products-wishlist{% endif %}{% if settings.hidden_compare %} hdt-hidden-products-compare{% endif %}{% if settings.uppercase_title %} hdt-pr-uppercase_title{% endif %}" lang="{{ request.locale.iso_code }}" dir="{{ dir }}">
+  <head>
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+      <link rel="apple-touch-icon" href="{{ settings.favicon | image_url: width: 48, height: 48 }}">
+    {%- endif -%}
+    {%- if settings.library_font == "shopify" -%}
+      {%- unless settings.type_header_font.system? and settings.type_body_font.system? -%}
+        <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+      {%- endunless -%}
+    {%- endif -%}
+
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; {{ 'general.meta.tag' | t }} "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; {{ 'general.meta.page' | t }} {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+
+    {%- if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+
+    {%- liquid
+      render 'social-meta-tags'
+      render 'css-variables', is_rtl: is_rtl
+      echo 'theme.css' | asset_url | stylesheet_tag
+      if request.page_type == "policy"
+      echo 'hdt-policy.css' | asset_url | stylesheet_tag
+      endif
+      render 'js-head'
+    -%}
+    {{ content_for_header }}
+    {%- endunless -%}
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    {{ 'shahzaib.css' | asset_url | stylesheet_tag }}
+
+  <!--Gem_Page_Header_Script-->
+{% render 'gem-app-header-scripts' %}
+<!--End_Gem_Page_Header_Script-->
+
+ <script>
+document.addEventListener('DOMContentLoaded', function() {
+  function getQueryParam(param) {
+    var urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(param);
+  }
+
+  var campaignId = getQueryParam('_j');
+  if (campaignId) {
+    fetch('{{ 'Affiliate_info.json' | file_url }}')
+      .then(response => response.json())
+      .then(data => {
+        // Normalize keys to lowercase
+        var normalizedData = {};
+        for (var key in data) {
+          normalizedData[key.toLowerCase()] = data[key];
+        }
+
+        // Use the lowercase version of campaignId
+        var affiliateInfo = normalizedData[campaignId.toLowerCase()];
+        if (affiliateInfo) {
+          var affiliateBox = document.createElement('div');
+
+          // ✅ Apply device-specific styles
+          if (window.innerWidth <= 768) {
+            // Mobile styles
+            affiliateBox.style = "position: absolute; top: 74px; left: 33px; right: 0; background-color: transparent; color: #F9F5F0; padding: 12px; text-align: center; z-index: 20; font-size: 11px;";
+          } else {
+            // Desktop styles
+            affiliateBox.style = "position: absolute; top: 92px; left: 0; right: 0; background-color: transparent; color: #F9F5F0; padding: 12px 12px; text-align: center; z-index: 20;";
+          }
+
+          var displayContent = '';
+          var phoneDisplay = affiliateInfo.phone
+            ? `<a href='tel:${affiliateInfo.phone}' style='color: #F9F5F0; text-decoration: none;'>${affiliateInfo.phone}</a>`
+            : 'No Phone Provided';
+          var emailDisplay = affiliateInfo.email
+            ? `<a href='mailto:${affiliateInfo.email}' style='color: #F9F5F0; text-decoration: none;'>${affiliateInfo.email}</a>`
+            : 'No Email Provided';
+          
+          if (affiliateInfo.company) {
+            displayContent = `${affiliateInfo.company}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;${phoneDisplay}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;${emailDisplay}`;
+          } else {
+            displayContent = `${affiliateInfo.name}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;${phoneDisplay}&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;${emailDisplay}`;
+          }
+
+          affiliateBox.innerHTML = displayContent;
+          document.body.appendChild(affiliateBox);
+        }
+      })
+      .catch(error => console.error('Error loading affiliate data:', error));
+  }
+});
+</script>
+
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  if (window.location.pathname === '/pages/contact') {
+    function getQueryParam(param) {
+      var urlParams = new URLSearchParams(window.location.search);
+      return urlParams.get(param);
+    }
+
+    var campaignId = getQueryParam('_j');
+    if (campaignId) {
+      fetch('{{ 'Affiliate_info.json' | file_url }}')
+        .then(response => response.json())
+        .then(data => {
+          var affiliateInfo = data[campaignId];
+          if (affiliateInfo) {
+            if (affiliateInfo.email) {
+              var emailElement = document.querySelector('a[href^="mailto:"]');
+              if (emailElement) {
+                emailElement.href = `mailto:${affiliateInfo.email}`;
+                emailElement.innerHTML = `<span class="top_text hdt-flex hdt-s-text2">Email Address</span><img src="https://cdn.shopify.com/s/files/1/0682/2104/2983/files/2.png?v=1698006689" alt="Email Icon" style="display: block; margin: 0 auto 5px;width:80px; height:80px">
+                ${affiliateInfo.email}`;
+                const parentBox = emailElement.closest('.hdt-icon-box__item');
+                if (parentBox) {
+                  const contentEl = parentBox.querySelector('.hdt-icon-box__content');
+                  if (contentEl) contentEl.style.display = 'none';
+                }
+                // Apply the specific style
+                if (emailElement.classList.contains('hdt-icon-box__inner') && emailElement.classList.contains('hdt-block')) {
+                  emailElement.style.color = '#472353';
+                  emailElement.style.fontWeight = '700';
+                  emailElement.style.fontSize = '15.79px';
+                }
+              }
+            }
+            if (affiliateInfo.phone) {
+              var phoneElement = document.querySelector('a[href^="tel:"]');
+              if (phoneElement) {
+                phoneElement.href = `tel:${affiliateInfo.phone}`;
+                phoneElement.innerHTML = `<span class="top_text hdt-flex hdt-s-text2">Phone Number</span><img src="https://cdn.shopify.com/s/files/1/0682/2104/2983/files/1_6b923575-ed56-42bb-91f7-0c314097f1e3.png?v=1698006689" alt="Phone Icon" style="display: block; margin: 0 auto 5px; width:80px; height:80px">
+                ${affiliateInfo.phone}`;
+                const parentBox = phoneElement.closest('.hdt-icon-box__item');
+                if (parentBox) {
+                  const contentEl = parentBox.querySelector('.hdt-icon-box__content');
+                  if (contentEl) contentEl.style.display = 'none';
+                }
+                // Apply the specific style
+                if (phoneElement.classList.contains('hdt-icon-box__inner') && phoneElement.classList.contains('hdt-block')) {
+                  phoneElement.style.color = '#472353';
+                  phoneElement.style.fontWeight = '700';
+                  phoneElement.style.fontSize = '15.79px';
+                }
+              }
+            }
+          }
+        })
+        .catch(error => console.error('Error loading affiliate data:', error));
+    }
+  }
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  function appendUTMParamsToLinks() {
+    var queryParams = window.location.search;
+    if (queryParams) {
+      var links = document.querySelectorAll('a');
+      links.forEach(function(link) {
+        var currentHref = link.href;
+        if (currentHref && !currentHref.includes('#') && !currentHref.includes('mailto:')) {
+          var newHref = new URL(currentHref, window.location.origin);
+          var existingSearchParams = new URLSearchParams(newHref.search);
+          var newSearchParams = new URLSearchParams(queryParams);
+          for (const [key, value] of newSearchParams) {
+            if (!existingSearchParams.has(key)) {
+              existingSearchParams.set(key, value);
+            }
+          }
+          newHref.search = existingSearchParams.toString();
+          link.href = newHref.toString();
+        }
+      });
+    }
+  }
+  appendUTMParamsToLinks();
+});
+</script>
+ 
+{% include 'pagefly-app-header' %}</head>
+  <body class="hdt-page-type-{{ request.page_type }}{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} template-{{ template.name }} template-{{ template.suffix }}">
+    {%- render 'js-variables' -%}
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}
+    {%- if request.page_type == "index" or request.page_type == "policy" -%}
+    <h1 class="hdt-hidden">{{ page_title | default: shop.name }}</h1>
+    {%- endif -%}
+    {%- render 's-dom-temp' -%}
+    <a class="skip-to-content-link button sr-only" href="#MainContent">{{ 'accessibility.skip_to_text' | t }}</a>
+    {%- sections 'header-group' -%}
+    {%- endunless -%}
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      {%- if request.page_type == "policy" -%}
+        {%- section 'main-heading' -%}
+      {%- endif -%}
+      {{ content_for_layout }}
+    </main>
+
+
+
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}
+    {%- sections 'footer-group' -%}
+
+    
+   <!-- Google Tag Manager NEW Biomat Shopify-->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-TKDNX2SH');</script>
+<!-- End Google Tag Manager -->
+
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-1007687940"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-1007687940');
+</script>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7Q8XNP5K7D"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-7Q8XNP5K7D');
+</script>
+  
+<!-- Hotjar Tracking Code for my site -->
+<script>
+    (function(h,o,t,j,a,r){
+        h.hj=h.hj||function(){(h.hj.q=h.hj.q||[]).push(arguments)};
+        h._hjSettings={hjid:3848665,hjsv:6};
+        a=o.getElementsByTagName('head')[0];
+        r=o.createElement('script');r.async=1;
+        r.src=t+h._hjSettings.hjid+j+h._hjSettings.hjsv;
+        a.appendChild(r);
+    })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');
+</script>
+
+    
+      {%- liquid
+      sections 'system-group'
+      if settings.enable_compare_popup
+        render 'compare-offcanvas'
+      endif
+      # theme-check-disable NestedSnippet
+      render 'system-bottom'
+      # theme-check-enable NestedSnippet
+      render 'structured-data'
+    -%}
+    {%- endunless -%}
+     <script>
+  (() => {
+    // Delegate all .upsell-variant-select change events
+    document.addEventListener('change', e => {
+      if (!e.target.matches('.upsell-variant-select')) return;
+
+      const select = e.target;
+      const card   = select.closest('.hdt-minicart-recommendations__item');
+      if (!card) return;
+
+      const form    = card.querySelector('form[action^="/cart/add"]');
+      const hidden  = form?.querySelector('input[name="id"]');
+      const jsonEl  = card.querySelector('.upsell-variants-json');
+      if (!form || !hidden || !jsonEl) return;
+
+      // parse variants and find the newly selected one
+      const variants = JSON.parse(jsonEl.textContent);
+      const newId    = parseInt(select.value, 10);
+      hidden.value   = newId;
+      const selected = variants.find(v => v.id === newId);
+
+      console.log('Now selectedVariant is', selected);
+
+      // update the in-card price if you have a .upsell-price .price element
+      const priceEl = card.querySelector('.upsell-price .price');
+      if (priceEl) {
+        priceEl.textContent = window.Shopify
+          ? Shopify.formatMoney(selected.price, window.Shopify.money_format)
+          : (selected.price / 100).toFixed(2);
+      }
+    });
+
+    // Immediately set the correct variant-id on page load (optional)
+    function syncInitialVariants() {
+      document.querySelectorAll('.hdt-minicart-recommendations__item').forEach(card => {
+        const select = card.querySelector('.upsell-variant-select');
+        const form   = card.querySelector('form[action^="/cart/add"]');
+        const hidden = form?.querySelector('input[name="id"]');
+        if (select && hidden) {
+          hidden.value = select.value;
+        }
+      });
+    }
+
+    document.addEventListener('DOMContentLoaded', syncInitialVariants);
+  })();
+</script>
+    <script>
+  document.addEventListener("DOMContentLoaded", function () {
+    document.querySelectorAll('.cproduct-variant_div').forEach(function (wrapper) {
+      const select = wrapper.querySelector('.cproduct-variant');
+      const checkoutBtn = wrapper.querySelector('.custom_Checkout');
+
+      if (select && checkoutBtn) {
+        // Set initial link
+        const initialOption = select.options[select.selectedIndex];
+        const initialUrl = initialOption.getAttribute('data-checkout');
+        if (initialUrl) {
+          checkoutBtn.setAttribute('href', initialUrl);
+        }
+
+        // Update on change
+        select.addEventListener('change', function () {
+          const selectedOption = this.options[this.selectedIndex];
+          const checkoutUrl = selectedOption.getAttribute('data-checkout');
+
+          if (checkoutUrl) {
+            checkoutBtn.setAttribute('href', checkoutUrl);
+          } else {
+            checkoutBtn.removeAttribute('href');
+          }
+        });
+      }
+    });
+  });
+</script>
+
+  <!--Gem_Page_Footer_Script-->
+  {%- liquid
+    assign gpTemplateSuffix = template.suffix
+    assign arrSplitSuffix = gpTemplateSuffix | split: '-'
+    if gpTemplateSuffix contains 'gem-' and gpTemplateSuffix contains '-template' and arrSplitSuffix.size == 3
+      assign isV6GpTemplate = true
+    endif
+    assign gpShopMeta = shop.metafields.gempages
+    if gpShopMeta
+      if gpShopMeta['productV6-default'] == 'true' and request.page_type == 'product'
+        assign isProductDefault = true
+      endif
+      if gpShopMeta['collectionV6-default'] == 'true' and request.page_type == 'collection'
+        assign isCollectionDefault = true
+      endif
+      if gpShopMeta['indexV6-default'] == 'true' and request.page_type == 'index'
+        assign isIndexDefault = true
+      endif
+      if isProductDefault or isCollectionDefault or isIndexDefault or isPreviewV6
+        assign isV6GpTemplate = true
+      endif
+    endif
+  %}
+  {% if isV6GpTemplate %}
+    {% render 'gem-app-footer-scripts', GEM_FOOTER_SCRIPT: GEM_FOOTER_SCRIPT %}
+  {% endif %}
+<!--End_Gem_Page_Footer_Script-->
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  // Check agar URL me "variant=" parameter hai
+  if (window.location.search.includes("variant=")) {
+    const url = new URL(window.location.href);
+    url.searchParams.delete("variant"); // remove only variant param
+    window.history.replaceState({}, document.title, url.pathname + url.search); 
+  }
+});
+</script>
+
+<style>
+  .hdt-product__buy-button .shopify-payment-button {
+   display: none !important;
+ }
+  .Choose input[type=radio]+.hdt-product-form_value.is-type-block .currency-converter-amount,
+  .Choose input[type=radio]+.hdt-product-form_value.is-type-block .currency-converter-wrapper-amount-box+span {
+    color: #472353 !important;
+}
+ .Voltage input[type=radio]:checked+.hdt-product-form_value.is-type-block .currency-converter-amount,
+ .Voltage input[type=radio]:checked+.hdt-product-form_value.is-type-block .currency-converter-wrapper-amount-box+span {
+    color: #ffffff !important;
+}
+</style>
+
+{% render 'custom_card_drawer' %}
+
+{% if page.handle == 'open-box-deals' %}
+  <style>
+    body.geo-checking .shopify-section {
+      opacity: 0.3;
+      pointer-events: none;
+    }
+    
+    #geo-block-overlay {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      z-index: 999999;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    
+    #geo-block-overlay.active {
+      display: flex !important;
+    }
+  </style>
+
+  <div id="geo-block-overlay">
+    <div style="max-width:650px; width:100%; text-align:center; padding:60px 40px; background:white; border-radius:12px; box-shadow:0 10px 40px rgba(0,0,0,0.1);">
+      <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#381d47" stroke-width="1.5" style="margin-bottom:30px; width: 100%;">
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+      </svg>
+      <h1 style="font-size:32px; margin-bottom:20px; color:#381d47; font-family:Boston,Georgia,serif;">Open Box Deals - US Only</h1>
+      <p style="font-size:18px; line-height:1.6; color:#666; margin-bottom:40px;">Our exclusive Open Box deals are currently available only to customers in the United States.</p>
+      <div style="background:#fef6db; padding:35px 30px; border-radius:8px; margin-bottom:30px;">
+        <p style="margin:12px 0; color:#381d47; font-size:18px; font-weight:600; margin-bottom:20px;">Questions or need assistance?</p>
+        <p style="margin:12px 0; color:#381d47; font-size:16px;">📞 <a href="tel:8885246628" style="color:#381d47; text-decoration:underline; font-weight:600;">1-888-524-6628</a> or <a href="tel:9096974114" style="color:#381d47; text-decoration:underline; font-weight:600;">1-909-697-4114</a></p>
+        <p style="margin:12px 0; color:#381d47; font-size:16px;">📧 <a href="mailto:connect@biomat.com" style="color:#381d47; text-decoration:underline; font-weight:600;">connect@biomat.com</a></p>
+      </div>
+      <a href="/" style="display:inline-block; padding:16px 45px; background:#381d47; color:white; text-decoration:none; border-radius:4px; font-weight:600; font-size:16px;">Return to Homepage</a>
+      <p style="font-size:14px; color:#999; margin-top:20px;">Detected location: <span id="detected-country">Checking...</span></p>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      'use strict';
+      
+      document.body.classList.add('geo-checking');
+      const overlay = document.getElementById('geo-block-overlay');
+      const countryDisplay = document.getElementById('detected-country');
+      
+      // Multiple geolocation APIs (fallback chain)
+      async function checkGeoLocation() {
+        const apis = [
+          {
+            url: 'https://ipapi.co/json/',
+            parse: (data) => ({ country: data.country_code, name: data.country_name })
+          },
+          {
+            url: 'https://api.country.is/',
+            parse: (data) => ({ country: data.country, name: data.country })
+          },
+          {
+            url: 'https://ipwhois.app/json/',
+            parse: (data) => ({ country: data.country_code, name: data.country })
+          }
+        ];
+        
+        for (let api of apis) {
+          try {
+            console.log('Trying API:', api.url);
+            const response = await fetch(api.url);
+            
+            if (!response.ok) continue;
+            
+            const data = await response.json();
+            const location = api.parse(data);
+            
+            console.log('✓ Location detected:', location);
+            
+            if (countryDisplay) {
+              countryDisplay.textContent = location.name || location.country;
+            }
+            
+            // Check if NOT in US
+            if (location.country !== 'US') {
+              blockAccess(location);
+              return;
+            } else {
+              allowAccess();
+              return;
+            }
+            
+          } catch (error) {
+            console.warn('API failed:', api.url, error);
+            continue;
+          }
+        }
+        
+        // All APIs failed - allow access
+        console.error('All geolocation APIs failed');
+        allowAccess();
+      }
+      
+      function blockAccess(location) {
+        console.log('🚫 BLOCKING ACCESS - Non-US visitor from:', location.country);
+        overlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        document.body.classList.remove('geo-checking');
+      }
+      
+      function allowAccess() {
+        console.log('✓ ACCESS GRANTED - US visitor');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+        document.body.classList.remove('geo-checking');
+      }
+      
+      // Run immediately
+      checkGeoLocation();
+    })();
+  </script>
+{% endif %}
+<script>
+(function() {
+  // Define open-box product handles to hide
+  const openBoxHandles = [
+    'amethyst-pillow-open-box',
+    'biomat®-professional-open-box',
+    'biomat®-mini-open-box',
+    'biobelt-open-box'
+  ];
+  
+  // Check if we're on the open-box-deals page
+  const isOpenBoxPage = window.location.pathname === '/pages/open-box-deals';
+  
+  // If we're on the open-box page, don't hide anything
+  if (isOpenBoxPage) return;
+  
+  // Function to hide open-box products
+  function hideOpenBoxProducts() {
+    // Target all product containers including predictive search
+    const selectors = [
+      'a[href*="/products/"]',
+      '.hdt-product',
+      '.hdt-pr-loop',
+      '.product-item',
+      '.grid__item',
+      '[data-results-search] a[href*="/products/"]',
+      '.hdt-mini-search__content a[href*="/products/"]'
+    ];
+    
+    const productLinks = document.querySelectorAll(selectors.join(', '));
+    
+    productLinks.forEach(function(link) {
+      const href = link.getAttribute('href');
+      if (!href) return;
+      
+      // Extract product handle from URL
+      const match = href.match(/\/products\/([^?#/]+)/);
+      if (!match) return;
+      
+      const productHandle = match[1];
+      
+      // Check if this is an open-box product
+      if (openBoxHandles.includes(productHandle)) {
+        // Find the parent product card to hide
+        const productCard = link.closest(
+          '.hdt-product, .hdt-pr-loop, .hdt-col-item, .grid__item, .product-item, .hdt-card-product__wrapper, [class*="product"]'
+        );
+        
+        if (productCard) {
+          productCard.style.display = 'none';
+        } else {
+          link.style.display = 'none';
+        }
+      }
+    });
+  }
+  
+  // Run immediately
+  hideOpenBoxProducts();
+  
+  // Run after page loads
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', hideOpenBoxProducts);
+  }
+  
+  // Watch for predictive search results loading
+  const predictiveSearchContainers = document.querySelectorAll('[data-results-search], .hdt-mini-search__content');
+  predictiveSearchContainers.forEach(function(container) {
+    if (window.MutationObserver) {
+      const observer = new MutationObserver(function() {
+        setTimeout(hideOpenBoxProducts, 100);
+      });
+      
+      observer.observe(container, {
+        childList: true,
+        subtree: true
+      });
+    }
+  });
+  
+  // Watch for changes in the entire document
+  if (window.MutationObserver) {
+    const globalObserver = new MutationObserver(function(mutations) {
+      // Check if the mutation involves search results
+      for (let mutation of mutations) {
+        if (mutation.target.closest('[data-results-search]') || 
+            mutation.target.closest('.hdt-mini-search__content')) {
+          hideOpenBoxProducts();
+          break;
+        }
+      }
+    });
+    
+    globalObserver.observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+  }
+  
+  // Run on search input to catch predictive search
+  setTimeout(hideOpenBoxProducts, 500);
+  setTimeout(hideOpenBoxProducts, 1000);
+  setTimeout(hideOpenBoxProducts, 2000);
+})();
+</script>
+</body>
+</html>
